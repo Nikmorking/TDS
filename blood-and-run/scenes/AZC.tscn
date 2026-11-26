@@ -1029,10 +1029,10 @@ environment = ExtResource("13_myhle")
 [node name="Заправка" type="Node" parent="." unique_id=126791314]
 
 [node name="Door" parent="Заправка" unique_id=582810663 instance=ExtResource("1_0u5sq")]
-transform = Transform3D(-1.9999998, 0, -1.7484554e-07, 0, 1.3631002, 0, 1.7484554e-07, 0, -1.9999998, -31.241535, -0.63350385, -12.434396)
+transform = Transform3D(-1.9999996, 0, -1.7484552e-07, 0, 1.3631, 0, 1.7484552e-07, 0, -1.9999996, -31.241535, -0.63350385, -12.434396)
 collision_layer = 15
 collision_mask = 15
-start_rot = Vector3(0, 180, 0)
+start_rot = Vector3(0, 90, 0)
 
 [node name="Door2" parent="Заправка" unique_id=1663869990 instance=ExtResource("5_vynuk")]
 transform = Transform3D(-0.99999964, 0, -8.742275e-08, 0, 1, 0, 8.742275e-08, 0, -0.99999964, -9.367741, -0.20644337, -11.063242)
