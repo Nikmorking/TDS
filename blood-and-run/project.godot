@@ -25,6 +25,7 @@ config/windows_native_icon="res://icons/B&R.ico"
 
 Global="*uid://cf612yait5ek5"
 Multiplayer="*uid://7frxd1y33wmr"
+LiveProbe="*res://addons/liveprobe/live_probe.gd"
 
 [display]
 
@@ -34,7 +35,7 @@ window/stretch/mode="canvas_items"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/LineRenderer/plugin.cfg")
+enabled=PackedStringArray("res://addons/LineRenderer/plugin.cfg", "res://addons/liveprobe/plugin.cfg")
 
 [input]
 

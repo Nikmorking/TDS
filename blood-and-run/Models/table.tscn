@@ -271,7 +271,7 @@ func vis(zakaz):
 	for i in zakaz.size():
 		checks[i].show()
 		if zakaz[i] == \"ahabka_buttonov\": 
-			labels[i].text.text = \"Hleb\"
+			labels[i].text = \"Hleb\"
 		else:
 			labels[i].text = zakaz[i]
 
