@@ -1,86 +1,125 @@
 [gd_scene format=3 uid="uid://daotjxau714ps"]
 
 [ext_resource type="Script" uid="uid://d0gbt6wokyeeb" path="res://scripts/minigame_musor.gd" id="1_kxeep"]
-[ext_resource type="Texture2D" uid="uid://dk0fnk86l0oi5" path="res://icon.png" id="2_xbjue"]
-[ext_resource type="Texture2D" uid="uid://devplyctska5l" path="res://icon.svg" id="3_xbjue"]
 
-[sub_resource type="GDScript" id="GDScript_xbjue"]
-resource_name = "mini_game"
-script/source = "extends Control
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_header"]
+bg_color = Color(0.08, 0.05, 0.12, 0.88)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.62, 0.16, 0.42, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
 
-@export var need_colstvo = 3
-var teck_colstvo = 0
-
-signal win
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-
-
-func start():
-	show()
-	for i in need_colstvo-1:
-		var node = $Area2D.duplicate()
-		node.position = node.position + Vector2(randi_range(-200, 200), randi_range(-200, 200))
-		add_child(node)
-	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-	Global.isOnMenu = true
-
-func _on_area_2d_2_area_entered(area: Area2D) -> void:
-	teck_colstvo += 1
-	area.queue_free()
-	if teck_colstvo == need_colstvo:
-		win.emit()
-		hide()
-		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
-		Global.isOnMenu = false
-	pass # Replace with function body.
-"
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_487ah"]
-radius = 67.18631
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cbbut"]
-size = Vector2(176, 315)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bag"]
+bg_color = Color(0.16, 0.12, 0.18, 0.92)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.75, 0.18, 0.45, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
 
 [node name="minigame_musor" type="Control" unique_id=750896181]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 1136.0
 offset_bottom = 682.0
-script = SubResource("GDScript_xbjue")
-
-[node name="Area2D" type="Area2D" parent="." unique_id=1702450192]
-position = Vector2(293, 260)
 script = ExtResource("1_kxeep")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=777512470]
-position = Vector2(98, 40)
-shape = SubResource("CircleShape2D_487ah")
+[node name="Background" type="ColorRect" parent="." unique_id=1959127780]
+color = Color(0.06, 0.03, 0.09, 0.82)
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
 
-[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1726194052]
-position = Vector2(100, 37)
-texture = ExtResource("2_xbjue")
+[node name="Header" type="Panel" parent="." unique_id=815431802]
+offset_left = 40.0
+offset_top = 28.0
+offset_right = 1096.0
+offset_bottom = 126.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_header")
+mouse_filter = 2
 
-[node name="Area2D2" type="Area2D" parent="." unique_id=237095069]
-position = Vector2(886, 162)
+[node name="Title" type="Label" parent="Header" unique_id=1299870961]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 24.0
+offset_top = 10.0
+offset_right = -220.0
+offset_bottom = 46.0
+theme_override_font_sizes/font_size = 28
+text = "Уборка мусора"
+vertical_alignment = 1
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=385062196]
-position = Vector2(78, 147.5)
-shape = SubResource("RectangleShape2D_cbbut")
+[node name="Hint" type="Label" parent="Header" unique_id=364091921]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 24.0
+offset_top = 48.0
+offset_right = -220.0
+offset_bottom = 84.0
+theme_override_font_sizes/font_size = 17
+text = "Перетащите мусор в пакет. Esc — отмена."
+vertical_alignment = 1
 
-[node name="Sprite2D" type="Sprite2D" parent="Area2D2" unique_id=1242624675]
-position = Vector2(71, 135)
-scale = Vector2(1.3196024, 2.5860937)
-texture = ExtResource("3_xbjue")
+[node name="Counter" type="Label" parent="Header" unique_id=616761940]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -190.0
+offset_top = 18.0
+offset_right = -24.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 34
+text = "0 / 3"
+horizontal_alignment = 2
+vertical_alignment = 1
 
-[connection signal="input_event" from="Area2D" to="Area2D" method="_on_input_event"]
-[connection signal="mouse_entered" from="Area2D" to="Area2D" method="_on_mouse_entered"]
-[connection signal="mouse_shape_entered" from="Area2D" to="Area2D" method="_on_mouse_shape_entered"]
-[connection signal="renamed" from="Area2D" to="." method="_on_area_2d_renamed"]
-[connection signal="area_entered" from="Area2D2" to="." method="_on_area_2d_2_area_entered"]
+[node name="Field" type="ColorRect" parent="." unique_id=1121271740]
+offset_left = 40.0
+offset_top = 146.0
+offset_right = 760.0
+offset_bottom = 650.0
+color = Color(0.12, 0.08, 0.16, 0.35)
+mouse_filter = 2
+
+[node name="Bag" type="Panel" parent="." unique_id=1936920164]
+offset_left = 820.0
+offset_top = 160.0
+offset_right = 1080.0
+offset_bottom = 610.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_bag")
+mouse_filter = 2
+
+[node name="BagLabel" type="Label" parent="Bag" unique_id=850384375]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_font_sizes/font_size = 32
+text = "ПАКЕТ"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BagHint" type="Label" parent="Bag" unique_id=469658998]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -54.0
+offset_bottom = -12.0
+theme_override_font_sizes/font_size = 16
+text = "брось сюда"
+horizontal_alignment = 1
+vertical_alignment = 1

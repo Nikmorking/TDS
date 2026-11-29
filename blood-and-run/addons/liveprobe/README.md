@@ -26,6 +26,7 @@ Autoload опрашивает файл каждый кадр; чтобы отп�
   узлы. Если `origin` не задан — используется позиция игрока.
 - `{"cmd":"teleport","position":[x,y,z],"yaw":180}` — переместить игрока.
 - `{"cmd":"find","name":"CollisionShape3D9"}` — поиск узлов по подстроке имени.
+- `{"cmd":"call","path":"/root/Node3D/cont_players/Player/Camera3D/minigame_musor","method":"start"}` — вызвать метод узла (например, открыть мини-игру без прохождения триггера).
 
 ## Пример (shell)
 

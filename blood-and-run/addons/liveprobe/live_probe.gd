@@ -66,6 +66,16 @@ func _handle(req: Dictionary) -> Dictionary:
 			var found: Array = []
 			_walk(get_tree().root, func(n, _ctx): if needle in n.name.to_lower(): found.append(str(n.get_path())), found)
 			return {"cmd": cmd, "matches": found}
+		"call":
+			var node = get_tree().root.get_node_or_null(str(req.get("path", "")))
+			if not node:
+				return {"error": "node not found", "path": str(req.get("path", ""))}
+			var method := str(req.get("method", ""))
+			if not node.has_method(method):
+				return {"error": "no method", "method": method}
+			var args: Array = req.get("args", [])
+			var result = node.callv(method, args)
+			return {"cmd": cmd, "method": method, "result": str(result)}
 		_:
 			return {"error": "unknown command", "cmd": cmd}
 
