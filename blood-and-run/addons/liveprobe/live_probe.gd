@@ -38,8 +38,9 @@ func _vec(v: Vector3) -> Array:
 	return [v.x, v.y, v.z]
 
 func _find_player() -> Node3D:
-	if Global and is_instance_valid(Global.player):
-		return Global.player
+	var global_node := get_node_or_null("/root/Global")
+	if global_node and is_instance_valid(global_node.player):
+		return global_node.player
 	return null
 
 func _handle(req: Dictionary) -> Dictionary:

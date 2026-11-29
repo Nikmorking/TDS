@@ -42,12 +42,14 @@ func start() -> void:
 		item.size = Vector2(110, 110)
 		item.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		item.z_index = 2
-		item.position = _spawn_position(index)
 		add_child(item)
+		item.position = _spawn_position(index)
+		item.size = Vector2(110, 110)
 		items.append(item)
 	_update_counter()
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-	Global.isOnMenu = true
+	var global_node := get_node_or_null("/root/Global")
+	if global_node: global_node.isOnMenu = true
 
 func _spawn_position(i: int) -> Vector2:
 	var column := i % 3
@@ -80,16 +82,16 @@ func _input(event: InputEvent) -> void:
 		return
 
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
-		var local := to_local(event.position)
+		var local: Vector2 = make_canvas_position_local(event.position)
 		if event.pressed:
 			# Берём самый верхний предмет под курсором
 			for i in range(items.size() - 1, -1, -1):
 				var item: Control = items[i]
-				if is_instance_valid(item) and item.get_rect().has_point(local - item.position):
+				if is_instance_valid(item) and Rect2(item.position, Vector2(110, 110)).has_point(local):
 					dragging = item
 					drag_offset = local - item.position
 					item.z_index = 5
-					set_input_as_handled()
+					get_viewport().set_input_as_handled()
 					break
 		elif dragging:
 			if _inside_bag(dragging):
@@ -97,15 +99,15 @@ func _input(event: InputEvent) -> void:
 			else:
 				dragging.z_index = 2
 			dragging = null
-			set_input_as_handled()
+			get_viewport().set_input_as_handled()
 
 	elif event is InputEventMouseMotion and dragging:
-		dragging.position = to_local(event.position) - drag_offset
-		set_input_as_handled()
+		dragging.position = make_canvas_position_local(event.position) - drag_offset
+		get_viewport().set_input_as_handled()
 
 	elif event is InputEventKey and event.pressed and event.keycode == KEY_ESCAPE:
 		_cancel()
-		set_input_as_handled()
+		get_viewport().set_input_as_handled()
 
 func _collect(item: Control) -> void:
 	items.erase(item)
@@ -122,11 +124,13 @@ func _finish() -> void:
 	win.emit()
 	hide()
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
-	Global.isOnMenu = false
+	var global_node := get_node_or_null("/root/Global")
+	if global_node: global_node.isOnMenu = false
 
 func _cancel() -> void:
 	running = false
 	_reset()
 	hide()
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
-	Global.isOnMenu = false
+	var global_node := get_node_or_null("/root/Global")
+	if global_node: global_node.isOnMenu = false
