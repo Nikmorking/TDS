@@ -3,14 +3,18 @@ extends Area3D
 var kol_musor = 0
 var mus = load("res://Расходники/rigid_body_3d.tscn")
 @export var maxim = 7
+var cleaned = false  # после уборки бак больше не заполняется
 
 func _ready():
 	bros_musor()
 
 func bros_musor():
-	kol_musor += 1
-	if kol_musor > maxim:
+	if cleaned:
+		return
+	if kol_musor >= maxim:
 		$Timer.stop()
+		return
+	kol_musor += 1
 	var musor = mus.instantiate()
 	$musor.add_child(musor)
 	for i in kol_musor:
@@ -20,6 +24,8 @@ func bros_musor():
 
 
 func _on_body_entered(body: Node3D):
+	if cleaned:
+		return
 	if !body.freeze:
 		if body.named == "paket":
 			return
@@ -28,10 +34,11 @@ func _on_body_entered(body: Node3D):
 	pass # Replace with function body.
 
 func pochin():
+	cleaned = true
 	for i in $musor.get_children():
 		i.queue_free()
 	kol_musor = 0
-	$Timer.start()
+	$Timer.stop()
 
 func _on_timer_timeout():
 	bros_musor()

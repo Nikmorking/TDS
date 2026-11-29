@@ -29,6 +29,12 @@ var pr = false
 func _on_timer_3_timeout() -> void:
 	if is_rem and pr:
 		#$"../game_ui".remont()
+		var target = get_tree().root.get_node_or_null(Global.target) if Global.target else null
+		if target:
+			var bin = target.get_parent()
+			if bin and bin.has_method("pochin"):
+				# Сколько кусков мусора в баке — столько и в мини-игре
+				$"../minigame_musor".need_colstvo = max(1, int(bin.get("kol_musor")))
 		$"../minigame_musor".start()
 	else:
 		$"../game_ui".off()
