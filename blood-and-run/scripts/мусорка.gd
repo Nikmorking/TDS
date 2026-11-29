@@ -4,6 +4,7 @@ var kol_musor = 0
 var mus = load("res://Расходники/rigid_body_3d.tscn")
 @export var maxim = 7
 var cleaned = false  # после уборки бак больше не заполняется
+var spawned: Array = []  # все созданные куски, в том числе унесённые из бака
 
 func _ready():
 	bros_musor()
@@ -17,6 +18,7 @@ func bros_musor():
 	kol_musor += 1
 	var musor = mus.instantiate()
 	$musor.add_child(musor)
+	spawned.append(musor)
 	for i in kol_musor:
 		if $musor.get_child_count() != 1:
 			$musor.get_children()[i].show()
@@ -35,10 +37,19 @@ func _on_body_entered(body: Node3D):
 
 func pochin():
 	cleaned = true
+	$Timer.stop()
+	$Timer.autostart = false
+	# Удаляем ВСЕ куски этого бака, включая те, что игрок унёс из $musor
+	for item in spawned:
+		if is_instance_valid(item):
+			var parent = item.get_parent()
+			if parent:
+				parent.remove_child(item)
+			item.free()
+	spawned.clear()
 	for i in $musor.get_children():
 		i.queue_free()
 	kol_musor = 0
-	$Timer.stop()
 
 func _on_timer_timeout():
 	bros_musor()
