@@ -367,6 +367,16 @@ func icons():
 
 
 func _on_minigame_musor_win():
+	if Global.target == null:
+		return
+	var target = get_tree().root.get_node_or_null(Global.target)
+	if not target:
+		return
+	var bin = target.get_parent()
+	# Не даём пакет и не «очищаем» пустую мусорку повторно
+	if not bin or not bin.has_method("pochin") or int(bin.get("kol_musor")) <= 0:
+		return
 	add_in_hand("paket")
-	get_tree().root.get_node(Global.target).get_parent().pochin()
+	bin.pochin()
+	Global.target = null
 	pass # Replace with function body.

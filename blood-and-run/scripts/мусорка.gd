@@ -30,6 +30,8 @@ func _on_body_entered(body: Node3D):
 func pochin():
 	for i in $musor.get_children():
 		i.queue_free()
+	kol_musor = 0
+	$Timer.start()
 
 func _on_timer_timeout():
 	bros_musor()

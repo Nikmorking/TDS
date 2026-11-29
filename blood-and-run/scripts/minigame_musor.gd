@@ -28,6 +28,7 @@ func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_STOP
 
 func start() -> void:
+	randomize()  # без этого randi_range каждый запуск выдаёт одинаковые позиции
 	_reset()
 	running = true
 	show()
@@ -51,13 +52,18 @@ func start() -> void:
 	var global_node := get_node_or_null("/root/Global")
 	if global_node: global_node.isOnMenu = true
 
-func _spawn_position(i: int) -> Vector2:
-	var column := i % 3
-	var row := i / 3
-	return Vector2(
-		110 + column * 180 + randi_range(-25, 25),
-		170 + row * 180 + randi_range(-25, 25)
-	)
+func _spawn_position(_i: int) -> Vector2:
+	# Пробуем развести куски мусора по игровому полю, а не в одну точку
+	for _attempt in 12:
+		var point := Vector2(randi_range(70, 610), randi_range(180, 520))
+		var free_place := true
+		for other in items:
+			if is_instance_valid(other) and other.position.distance_to(point) < 130:
+				free_place = false
+				break
+		if free_place:
+			return point
+	return Vector2(randi_range(70, 610), randi_range(180, 520))
 
 func _reset() -> void:
 	for item in items:
