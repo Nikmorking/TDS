@@ -19,6 +19,7 @@ var mouse_sens = 0.3
 var krest = false
 var krest_pos:Vector3
 var target 
+var mini_game = false
 
 signal bad
 signal load

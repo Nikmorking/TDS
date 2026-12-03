@@ -904,8 +904,8 @@ label_settings = SubResource("LabelSettings_f1ej7")
 
 [connection signal="timeout" from="Camera3D/game_ui/Timer" to="Camera3D/game_ui" method="_on_timer_timeout"]
 [connection signal="animation_finished" from="Camera3D/руки/SpringArm3D/AnimationPlayer" to="Camera3D/руки" method="_on_animation_player_animation_finished"]
-[connection signal="timeout" from="Camera3D/руки/Timer" to="Camera3D/руки" method="_on_tik_timeout"]
 [connection signal="timeout" from="Camera3D/руки/Timer" to="Camera3D/руки" method="icons"]
+[connection signal="timeout" from="Camera3D/руки/Timer" to="Camera3D/руки" method="_on_tik_timeout"]
 [connection signal="timeout" from="Camera3D/руки/Timer3" to="Camera3D/руки" method="_on_timer_3_timeout"]
 [connection signal="animation_finished" from="Camera3D/end_day/AnimationPlayer" to="Camera3D/end_day/AnimationPlayer" method="_on_day_finished"]
 [connection signal="timeout" from="Camera3D/Duhota/Out" to="Camera3D/Duhota" method="_on_out_timeout"]

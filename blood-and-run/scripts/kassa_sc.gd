@@ -1,4 +1,4 @@
-extends CSGBox3D
+extends  Node3D
 
 var kol_stakan = 0
 var cofe = 0

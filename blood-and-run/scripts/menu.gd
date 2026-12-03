@@ -50,7 +50,7 @@ func _input(event: InputEvent) -> void:
 					$VBoxContainer.add_child(item)
 			else:
 				$Label.text = "no_server"
-		else:
+		elif !Global.mini_game:
 			cont()
 
 
