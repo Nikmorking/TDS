@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://d3m08o82bu630"]
+
+[ext_resource type="PackedScene" uid="uid://8w3arc70eocp" path="res://Сцены/колос.tscn" id="1_f54yy"]
+
+[sub_resource type="GDScript" id="GDScript_f54yy"]
+script/source = "extends Node2D
+
+@onready var min_x = 478.0
+@onready var max_x = 720.0
+@onready var min_y = 174.0
+@onready var max_y = 496.0
+var colichestvo = 1
+var r 
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+
+
+func _on_area_2d_area_entered(area: Area2D) -> void:
+	if r != 1:
+		var random_x = randf_range(min_x, max_x)
+		var random_y = randf_range(min_y, max_y)
+		var random_position = Vector2(random_x, random_y)
+		global_position = random_position
+		$Timer.stop()
+		$Timer.start()
+	if r == 1:
+		if area.name == \"cursor\":
+			$zabral.start()
+	pass
+
+func _on_area_2d_area_exited(area: Area2D) -> void:
+	if r == 1:
+		if area.name == \"cursor\":
+			$zabral.stop()
+	pass # Replace with function body.
+
+func _on_timer_timeout() -> void:
+	$Timer2.stop()
+	r = 1
+	$AnimatedSprite2D3.visible = true
+	$AnimatedSprite2D5.visible = true
+	$AnimatedSprite2D6.visible = true
+	$AnimatedSprite2D4.visible = true
+	pass # Replace with function body.
+
+func _on_timer_2_timeout() -> void:
+	queue_free()
+	pass # Replace with function body.
+
+
+func _on_zabral_timeout() -> void:
+	vse.pshenica += colichestvo
+	queue_free()
+	pass # Replace with function body.
+"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_f54yy"]
+radius = 13.0
+
+[node name="Kolosi" type="Node2D" unique_id=1837563120]
+script = SubResource("GDScript_f54yy")
+
+[node name="AnimatedSprite2D3" parent="." unique_id=923991893 instance=ExtResource("1_f54yy")]
+visible = false
+position = Vector2(-10, -7)
+scale = Vector2(0.5, 0.5)
+frame_progress = 0.49012473
+
+[node name="AnimatedSprite2D5" parent="." unique_id=988002980 instance=ExtResource("1_f54yy")]
+visible = false
+position = Vector2(1, -12)
+scale = Vector2(0.5, 0.5)
+frame_progress = 0.9935747
+
+[node name="AnimatedSprite2D6" parent="." unique_id=1999296446 instance=ExtResource("1_f54yy")]
+visible = false
+position = Vector2(12, -6)
+scale = Vector2(0.5, 0.5)
+frame_progress = 0.26148322
+
+[node name="AnimatedSprite2D4" parent="." unique_id=2010226986 instance=ExtResource("1_f54yy")]
+visible = false
+position = Vector2(0, 5)
+scale = Vector2(0.5, 0.5)
+frame_progress = 0.2693152
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1950870263]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1743148755]
+position = Vector2(1, -1)
+shape = SubResource("CircleShape2D_f54yy")
+
+[node name="Timer" type="Timer" parent="." unique_id=1282236463]
+wait_time = 0.1
+one_shot = true
+autostart = true
+
+[node name="Timer2" type="Timer" parent="." unique_id=1229396035]
+one_shot = true
+autostart = true
+
+[node name="zabral" type="Timer" parent="." unique_id=204385517]
+wait_time = 0.5
+one_shot = true
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="area_exited" from="Area2D" to="." method="_on_area_2d_area_exited"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
+[connection signal="timeout" from="zabral" to="." method="_on_zabral_timeout"]

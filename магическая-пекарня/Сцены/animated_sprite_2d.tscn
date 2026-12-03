@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bpwi5mqmwdc8b"]
+
+[ext_resource type="Texture2D" uid="uid://dm7xqnomw33u2" path="res://Картинки/Трава.png" id="1_eoo7q"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xybji"]
+atlas = ExtResource("1_eoo7q")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_edue2"]
+atlas = ExtResource("1_eoo7q")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oepqa"]
+atlas = ExtResource("1_eoo7q")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qeq6b"]
+atlas = ExtResource("1_eoo7q")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8r1hi"]
+animations = [{
+"frames": [{
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_xybji")
+}, {
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_edue2")
+}, {
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_oepqa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qeq6b")
+}, {
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_oepqa")
+}, {
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_edue2")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=318789621]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_8r1hi")
+frame_progress = 0.76267344

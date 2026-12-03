@@ -239,7 +239,6 @@ func _colling():
 			pass
 		elif col.name == "schitok" or col.name == "musorka3":
 			get_node("Timer3").start()
-			print(col.get_parent().mini_type)
 			Global.target = col.get_parent().get_path()
 		
 	elif col.is_class("RigidBody3D"):

@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bahayaumk5rus"]
+
+[ext_resource type="Texture2D" uid="uid://bb21yevaeokx" path="res://Картинки/Круг.png" id="1_iq37d"]
+
+[sub_resource type="GDScript" id="GDScript_iq37d"]
+script/source = "extends Node2D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+
+func _physics_process(delta: float) -> void:
+	global_position = get_global_mouse_position()
+"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_elt3k"]
+
+[node name="cursor" type="Node2D" unique_id=18391454]
+scale = Vector2(2.52, 2.52)
+script = SubResource("GDScript_iq37d")
+
+[node name="cursor" type="Area2D" parent="." unique_id=1451121775]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="cursor" unique_id=1460461615]
+shape = SubResource("CircleShape2D_elt3k")
+
+[node name="Круг" type="Sprite2D" parent="." unique_id=269138790]
+texture_filter = 1
+scale = Vector2(0.157, 0.157)
+texture = ExtResource("1_iq37d")
+offset = Vector2(0.5, 0)
