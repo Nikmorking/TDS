@@ -32,12 +32,12 @@ func _on_timer_3_timeout() -> void:
 		if !target: return
 		print(target.get_class())
 		if target.mini_type == "Musorka":
-			var bin = target.get_parent()
+			var bin = target
 			if bin and bin.has_method("pochin"):
 				# Сколько кусков мусора в баке — столько и в мини-игре
 				$"../minigame_musor".need_colstvo = max(1, int(bin.get("kol_musor")))	
 			$"../minigame_musor".start()
-		elif target.mini_type == "Schitok":
+		elif target.mini_type == "Schitok" and !Global.light_work:
 			$"../minigame_schitok".start()
 		pass # Replace with function body.
 
@@ -239,8 +239,8 @@ func _colling():
 			pass
 		elif col.name == "schitok" or col.name == "musorka3":
 			get_node("Timer3").start()
-			print(col.mini_type)
-			Global.target = col.get_path()
+			print(col.get_parent().mini_type)
+			Global.target = col.get_parent().get_path()
 		
 	elif col.is_class("RigidBody3D"):
 		if !col.freeze:

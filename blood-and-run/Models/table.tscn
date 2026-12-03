@@ -1004,7 +1004,7 @@ size = Vector3(1.0023499, 0.7156677, 1)
 material = SubResource("ShaderMaterial_78bpj")
 
 [node name="radio" type="Node3D" parent="." unique_id=2024080828]
-transform = Transform3D(-1.7484556e-08, 0, 0.4, 0, 0.4, 0, -0.4, 0, -1.7484556e-08, -22.751389, 0.6141075, -15.299611)
+transform = Transform3D(0.1423808, 0, 0.25825256, 0, 0.29490113, 0, -0.25825256, 0, 0.1423808, -22.610266, 0.72266674, -15.234942)
 
 [node name="Cube" type="MeshInstance3D" parent="radio" unique_id=1004744444]
 transform = Transform3D(100, -4.5474735e-13, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 0.00806427, 2.3841858e-07, -0.0045433044)
@@ -1026,7 +1026,7 @@ skeleton = NodePath("")
 
 [node name="Цилиндр_015" type="MeshInstance3D" parent="radio" unique_id=1385509355]
 transform = Transform3D(-80.16699, 59.776684, 9.621344e-06, 59.776684, 80.16699, -1.7216331e-06, -8.742277e-06, 4.3711384e-06, -100, -0.407441, 0.29090062, -0.47580048)
-material_override = ExtResource("17_qxx78")
+material_override = SubResource("StandardMaterial3D_qxx78")
 mesh = SubResource("ArrayMesh_v54ep")
 skeleton = NodePath("")
 

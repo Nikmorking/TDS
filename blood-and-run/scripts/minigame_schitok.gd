@@ -11,9 +11,12 @@ func add():
 	print(schot)
 	if schot == need:
 		Global.esc()
+		hide()
 		Global.win_minigame.emit("schitok")
+		Global.mini_game = false
 
 
 func start():
 	show()
 	Global.stop()
+	Global.mini_game = true
