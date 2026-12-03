@@ -27,32 +27,21 @@ var aim = false
 var pr = false
 
 func _on_timer_3_timeout() -> void:
-		if is_rem and pr and !Global.light_work and !obj:
-			$"../game_ui/TextureProgressBar".show()
-			chin += 2
-			$"../game_ui/TextureProgressBar".value = chin
-			if chin == 100:
-				chin = 0
-				$"../game_ui/TextureProgressBar".hide()
-				Global.light_off.rpc()
-		else:
-			chin = 0
-			$"../game_ui/TextureProgressBar".hide()
+		#$"../game_ui".remont()
+		var target = get_tree().root.get_node_or_null(Global.target) if Global.target else null
+		if !target: return
+		print(target.get_class())
+		if target.mini_type == "Musorka":
+			var bin = target.get_parent()
+			if bin and bin.has_method("pochin"):
+				# Сколько кусков мусора в баке — столько и в мини-игре
+				$"../minigame_musor".need_colstvo = max(1, int(bin.get("kol_musor")))	
+			$"../minigame_musor".start()
+		elif target.mini_type == "Schitok":
+			$"../minigame_schitok".start()
 		pass # Replace with function body.
 
-func _input(event):
-	if Global.mp_mode != "offline" and multiplayer.multiplayer_peer.get_connection_status() == MultiplayerPeer.CONNECTION_CONNECTED:
-			if not is_multiplayer_authority():
-				return # Если это сетевой клон чужого игрока, полностью игнорируем нажатие
-	elif Input.is_action_just_released("ui_open"):
-		pr = false
-	elif Input.is_action_just_pressed("ui_open") and !Global.isOnMenu:
-		print("click")
-		pr = true
-		if $SpringArm3D/Hand.get_child_count() >0: obj = $SpringArm3D/Hand.get_child(0)
-		if Global.mp_mode == "offline":
-			printt(obj)
-			if obj:
+func stav_to()->Node:
 				var stav = [obj.named, obj.global_position]
 				obj.queue_free()
 				await get_tree().create_timer(0.0_7).timeout
@@ -61,6 +50,32 @@ func _input(event):
 				node.look_at(Global.get_papa(2, self).global_position)
 				node.rotation.x = 0
 				node.rotation.z = 0
+				return node
+
+
+
+func _input(event):
+	if Global.mp_mode != "offline" and multiplayer.multiplayer_peer.get_connection_status() == MultiplayerPeer.CONNECTION_CONNECTED:
+			if not is_multiplayer_authority():
+				return # Если это сетевой клон чужого игрока, полностью игнорируем нажатие
+	elif Input.is_action_just_released("ui_open"):
+		pr = false
+	elif Input.is_action_just_pressed("pkm") and !Global.isOnMenu:
+		$Timer2.start()
+	elif Input.is_action_just_released("pkm") and !Global.isOnMenu:
+		if $SpringArm3D/Hand.get_child_count() >0: obj = $SpringArm3D/Hand.get_child(0)
+		if obj:
+			var node = await stav_to()
+			print((1+sin(get_parent().rotation.x))/2, " ", (1+cos(get_parent().rotation.x))/2)
+			node.linear_velocity = (global_position - Global.player.global_position)*$Timer2.time_left*0.03
+	elif Input.is_action_just_pressed("ui_open") and !Global.isOnMenu:
+		print("click")
+		pr = true
+		if $SpringArm3D/Hand.get_child_count() >0: obj = $SpringArm3D/Hand.get_child(0)
+		if Global.mp_mode == "offline":
+			printt(obj)
+			if obj: var node = await stav_to()
+				#node.linear_velocity.z = -10 * cos(get_parent().rotation.z)
 			else:
 				if $RayCast3D.is_colliding(): _colling()
 		else: if Global.lobby_ready:
@@ -79,7 +94,7 @@ func _input(event):
 			$SpringArm3D.spring_length -= 0.1
 	elif Input.is_action_just_pressed("eat"):
 		eat()
-			
+
 var tea = 0
 func eat():
 		var chi = get_node("SpringArm3D/Hand").get_child(0)
@@ -222,9 +237,11 @@ func _colling():
 					add_in_hand.rpc( "snack")
 					kasa.vzat_snack.rpc()
 			pass
-		elif col.name == "schitok":
+		elif col.name == "schitok" or col.name == "musorka3":
 			get_node("Timer3").start()
-			is_rem = true
+			print(col.mini_type)
+			Global.target = col.get_path()
+		
 	elif col.is_class("RigidBody3D"):
 		if !col.freeze:
 			await get_tree().create_timer(0.05).timeout
@@ -292,6 +309,7 @@ func add_in_hand(data):
 		node.position = Vector3.ZERO
 		node.name = node.name + str(kol)
 		node.freeze = true
+		node.get_node('Coll').disabled = true
 		kol += 1
 		print(node.get_class())
 		hand_marker.add_child(node)
@@ -341,6 +359,12 @@ func icons():
 					Global.nav_door.emit(col, true)
 			elif col_name == "big musorka":
 					$"../game_ui".change("Лупа")
+			elif col_name == "schitok": 
+				if $SpringArm3D/Hand.get_child_count() == 0  and !Global.light_work:
+					$"../game_ui".change("work")
+			elif col_name == "musorka3": 
+				#if $SpringArm3D/Hand.get_child_count() == 1:
+				$"../game_ui".change("work")
 			else:
 				if col.is_class("RigidBody3D") or col.name == "Бак" or Global.get_papa(2, col).name == "Ящики":
 					$"../game_ui".change("Sprite2D")
@@ -349,3 +373,19 @@ func icons():
 						$"../game_ui".change("Sprite2D")
 	if !$RayCast3D.get_collider(): $"../game_ui".back()
 	pass
+
+
+func _on_minigame_musor_win():
+	if Global.target == null:
+		return
+	var target = get_tree().root.get_node_or_null(Global.target)
+	if not target:
+		return
+	var bin = target.get_parent()
+	# Не даём пакет и не «очищаем» пустую мусорку повторно
+	if not bin or not bin.has_method("pochin") or int(bin.get("kol_musor")) <= 0:
+		return
+	add_in_hand("paket")
+	bin.pochin()
+	Global.target = null
+	pass # Replace with function body.

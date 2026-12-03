@@ -18,6 +18,8 @@ var light_work = true
 var mouse_sens = 0.3
 var krest = false
 var krest_pos:Vector3
+var target 
+var mini_game = false
 
 signal bad
 signal load
@@ -27,11 +29,17 @@ signal end_dialog
 signal start_dialog
 signal nav_door 
 signal translate 
+signal win_minigame
 
 
 var ekran: MeshInstance3D
 var mat: StandardMaterial3D
 var knopka: MeshInstance3D
+
+func stop():
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+	isOnMenu = true
+
 
 @rpc("any_peer", "call_local")
 func light_off():
@@ -99,6 +107,7 @@ func syn_players(player_s):
 	_syn_players.emit(players[0].back(), players[1].back())
 
 func esc():
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	get_tree().paused = false
 	isOnMenu = false
 
@@ -159,3 +168,8 @@ func load_game():
 		papa.min = int(node_data.get(8))
 		load.emit()
 	pass
+
+func sgn(vec1, vec2)->int:
+	if vec1 - vec2 >0: return 1
+	elif vec1 - vec2 <0: return -1
+	else: return 0

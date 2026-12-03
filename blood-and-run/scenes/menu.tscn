@@ -1,0 +1,291 @@
+[gd_scene format=3 uid="uid://dmc22ysm5wxdw"]
+
+[ext_resource type="Script" uid="uid://drjt1yu0s6a0o" path="res://scripts/menu.gd" id="1_4ytvr"]
+[ext_resource type="Texture2D" uid="uid://be2meyinowmx1" path="res://Texture/menu.png" id="2_g3eks"]
+[ext_resource type="AudioStream" uid="uid://dkmxx220ci41x" path="res://sounds/close.wav" id="3_v86rl"]
+[ext_resource type="AudioStream" uid="uid://b6abahg8uksh6" path="res://sounds/open.wav" id="4_13sgg"]
+[ext_resource type="AudioStream" uid="uid://tomgjbqso8ed" path="res://sounds/Navodka.mp3" id="5_i6lef"]
+
+[sub_resource type="Animation" id="Animation_415sf"]
+resource_name = "Open"
+length = 2.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Quit:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-296, 408), Vector2(-296, 408), Vector2(53, 408)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Settings:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.53333336, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-296, 289), Vector2(-296, 289), Vector2(53, 289)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("continue:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-296, 175), Vector2(53, 175)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Save:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1.5, 2.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-296, 500), Vector2(-296, 500), Vector2(53, 500)]
+}
+
+[sub_resource type="Animation" id="Animation_myhle"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Quit:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(53, 408)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Settings:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(53, 289)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("continue:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(53, 175)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Save:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(53, 500)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rcbt2"]
+_data = {
+&"Open": SubResource("Animation_415sf"),
+&"RESET": SubResource("Animation_myhle")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_jej6c"]
+font_size = 32
+
+[node name="Menu" type="Control" unique_id=598615810]
+process_mode = 3
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1150.0
+offset_bottom = 647.0
+script = ExtResource("1_4ytvr")
+
+[node name="continue" type="Button" parent="." unique_id=145941996]
+process_mode = 3
+layout_mode = 0
+offset_left = 53.0
+offset_top = 175.0
+offset_right = 328.0
+offset_bottom = 246.0
+focus_neighbor_bottom = NodePath("../Settings")
+theme_override_font_sizes/font_size = 32
+text = "cont"
+flat = true
+alignment = 0
+
+[node name="Settings" type="Button" parent="." unique_id=1872698778]
+process_mode = 3
+layout_mode = 0
+offset_left = 53.0
+offset_top = 289.0
+offset_right = 328.0
+offset_bottom = 360.0
+focus_neighbor_top = NodePath("../continue")
+focus_neighbor_bottom = NodePath("../Quit")
+theme_override_font_sizes/font_size = 32
+text = "set"
+flat = true
+alignment = 0
+
+[node name="Quit" type="Button" parent="." unique_id=1671546404]
+process_mode = 3
+layout_mode = 0
+offset_left = 53.0
+offset_top = 408.0
+offset_right = 328.0
+offset_bottom = 479.0
+focus_neighbor_top = NodePath("../Settings")
+focus_neighbor_right = NodePath("../VBoxContainer")
+focus_neighbor_bottom = NodePath("../Save")
+theme_override_font_sizes/font_size = 32
+text = "exit"
+flat = true
+alignment = 0
+
+[node name="Save" type="Button" parent="." unique_id=2009857845]
+process_mode = 3
+layout_mode = 0
+offset_left = 53.0
+offset_top = 500.0
+offset_right = 328.0
+offset_bottom = 571.0
+focus_neighbor_top = NodePath("../Quit")
+focus_neighbor_right = NodePath("../MarginContainer/VBoxContainer/HBoxContainer/en")
+theme_override_font_sizes/font_size = 32
+text = "Save"
+flat = true
+alignment = 0
+
+[node name="Menu" type="Sprite2D" parent="." unique_id=1240154005]
+process_mode = 3
+modulate = Color(1, 1, 1, 0.40392157)
+z_index = -1
+position = Vector2(575, 325)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_g3eks")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=760773794]
+process_mode = 3
+libraries/ = SubResource("AnimationLibrary_rcbt2")
+speed_scale = 1.67
+
+[node name="Close" type="AudioStreamPlayer2D" parent="." unique_id=1066957803]
+process_mode = 3
+stream = ExtResource("3_v86rl")
+volume_db = 10.0
+
+[node name="Open" type="AudioStreamPlayer2D" parent="." unique_id=166605026]
+process_mode = 3
+stream = ExtResource("4_13sgg")
+volume_db = 10.0
+
+[node name="Nakodka" type="AudioStreamPlayer2D" parent="." unique_id=2065529014]
+process_mode = 3
+stream = ExtResource("5_i6lef")
+volume_db = -20.0
+
+[node name="HSlider" type="HSlider" parent="." unique_id=28502081]
+visible = false
+layout_mode = 0
+offset_left = 432.0
+offset_top = 547.0
+offset_right = 832.0
+offset_bottom = 602.0
+focus_neighbor_left = NodePath("../Quit")
+focus_neighbor_top = NodePath("../Quit")
+min_value = 0.1
+max_value = 1.0
+step = 0.05
+value = 0.30000000000000004
+
+[node name="Label" type="Label" parent="." unique_id=65312064]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 82.0
+offset_right = 319.0
+offset_bottom = 127.0
+label_settings = SubResource("LabelSettings_jej6c")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1509113050]
+layout_mode = 0
+offset_left = 970.0
+offset_top = 35.0
+offset_right = 1010.0
+offset_bottom = 75.0
+
+[node name="ready" type="Button" parent="VBoxContainer" unique_id=1554172054]
+layout_mode = 2
+text = "Все готовы"
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1406809819]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -58.0
+offset_top = -58.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/margin_right = 23
+theme_override_constants/margin_bottom = 23
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=284555079]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer" unique_id=941696134]
+layout_mode = 2
+text = "v0.0.67"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1118913279]
+layout_mode = 2
+
+[node name="en" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1907240116]
+layout_mode = 2
+text = "en"
+
+[node name="ru" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1177876398]
+layout_mode = 2
+text = "ru
+"
+
+[connection signal="button_down" from="continue" to="." method="_on_continue_button_down"]
+[connection signal="focus_entered" from="continue" to="." method="focus_entered"]
+[connection signal="button_down" from="Settings" to="." method="_on_settings_button_down"]
+[connection signal="focus_entered" from="Settings" to="." method="focus_entered"]
+[connection signal="button_down" from="Quit" to="." method="_on_quit_button_down"]
+[connection signal="focus_entered" from="Quit" to="." method="focus_entered"]
+[connection signal="button_down" from="Save" to="." method="_on_save_button_down"]
+[connection signal="focus_entered" from="Save" to="." method="focus_entered"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
+[connection signal="button_down" from="VBoxContainer/ready" to="." method="_on_ready_button_down"]
+[connection signal="button_down" from="MarginContainer/VBoxContainer/HBoxContainer/en" to="." method="_on_en_button_down"]
+[connection signal="button_down" from="MarginContainer/VBoxContainer/HBoxContainer/ru" to="." method="_on_ru_button_down"]

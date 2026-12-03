@@ -30,9 +30,8 @@ func _input(event: InputEvent) -> void:
 				return # Если это сетевой клон чужого игрока, полностью игнорируем нажатие
 		if !Global.isOnMenu:
 			#get_tree().paused = true
-			Global.isOnMenu = true
+			Global.stop()
 			$Open.play()
-			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 			#$CharacterBody3D.velocity = Vector3(0, 0, 0)
 			get_parent().get_node("game_ui").hide()
 			show()
@@ -51,7 +50,7 @@ func _input(event: InputEvent) -> void:
 					$VBoxContainer.add_child(item)
 			else:
 				$Label.text = "no_server"
-		else:
+		elif !Global.mini_game:
 			cont()
 
 
@@ -62,7 +61,6 @@ func cont():
 	Global.esc()
 	Global.end_dialog.emit()
 	$Close.play()
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	get_parent().get_node("game_ui").show()
 	hide()
 	for i in $"../Dialog/VBoxContainer/MarginContainer/ScrollContainer/VBoxContainer".get_children():

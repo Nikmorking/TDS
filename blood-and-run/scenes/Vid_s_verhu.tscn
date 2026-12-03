@@ -346,10 +346,6 @@ size = Vector3(0.089877605, 2.4451509, 3.5301208)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.348595, 1.8473511, -5.4766827)
 shape = SubResource("BoxShape3D_ro5by")
 
-[node name="CollisionShape3D9" type="CollisionShape3D" parent="Заправка/Стены" unique_id=1985056939]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.888184, 1.8473511, 2.7126198)
-shape = SubResource("BoxShape3D_5dt2e")
-
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Заправка/Стены" unique_id=343500190]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.301947, 1.8473511, -14.735563)
 shape = SubResource("BoxShape3D_emvpd")

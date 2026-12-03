@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://x71wn3l31m2k"]
+
+[ext_resource type="Script" uid="uid://cc4vq7cr8pd4r" path="res://scripts/line_2d.gd" id="1_4vkq6"]
+[ext_resource type="Script" uid="uid://bvsj0c774lyg5" path="res://scripts/minigame_schitok.gd" id="1_jv6f5"]
+
+[node name="minigame_schitok" type="Control" unique_id=929253845]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 11.0
+offset_top = 3.0
+offset_right = 1167.0
+offset_bottom = 656.0
+script = ExtResource("1_jv6f5")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=741522787]
+layout_mode = 0
+offset_left = 130.0
+offset_top = 94.0
+offset_right = 196.0
+offset_bottom = 233.0
+color = Color(0, 1, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1814694614]
+layout_mode = 0
+offset_left = 260.0
+offset_top = 87.0
+offset_right = 326.0
+offset_bottom = 226.0
+color = Color(1, 0, 0, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1902528739]
+layout_mode = 0
+offset_left = 399.0
+offset_top = 89.0
+offset_right = 465.0
+offset_bottom = 228.0
+color = Color(1, 1, 0, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=929225724]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 89.0
+offset_right = 606.0
+offset_bottom = 228.0
+color = Color(0, 0, 1, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="." unique_id=1576869496]
+layout_mode = 0
+offset_left = 271.0
+offset_top = 374.0
+offset_right = 337.0
+offset_bottom = 513.0
+color = Color(0, 1, 0, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="." unique_id=92339041]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 367.0
+offset_right = 484.0
+offset_bottom = 506.0
+color = Color(1, 0, 0, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="." unique_id=507351460]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 366.0
+offset_right = 622.0
+offset_bottom = 505.0
+color = Color(1, 1, 0, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="." unique_id=229901048]
+layout_mode = 0
+offset_left = 142.0
+offset_top = 385.0
+offset_right = 208.0
+offset_bottom = 524.0
+color = Color(0, 0, 1, 1)
+
+[node name="Line2D" type="Line2D" parent="." unique_id=132292067]
+position = Vector2(176, 422)
+points = PackedVector2Array(0, 0, 0, 0)
+default_color = Color(0, 0, 1, 1)
+script = ExtResource("1_4vkq6")
+
+[node name="Button1" type="Button" parent="Line2D" unique_id=1522844104]
+offset_left = -36.0
+offset_top = -39.0
+offset_right = 33.0
+offset_bottom = 103.0
+pivot_offset = Vector2(34, 79)
+flat = true
+
+[node name="Button2" type="Button" parent="Line2D" unique_id=1355601046]
+offset_left = 365.0
+offset_top = -331.0
+offset_right = 434.0
+offset_bottom = -189.0
+pivot_offset = Vector2(40, 65)
+flat = true
+
+[node name="Line2D2" type="Line2D" parent="." unique_id=123984828]
+position = Vector2(301, 411)
+points = PackedVector2Array(0, 0, 0, 0)
+default_color = Color(0.19641912, 1, 0, 1)
+script = ExtResource("1_4vkq6")
+
+[node name="Button1" type="Button" parent="Line2D2" unique_id=910790672]
+offset_left = -33.0
+offset_top = -37.0
+offset_right = 36.0
+offset_bottom = 105.0
+pivot_offset = Vector2(35, 72)
+flat = true
+
+[node name="Button2" type="Button" parent="Line2D2" unique_id=869249460]
+offset_left = -171.0
+offset_top = -316.0
+offset_right = -102.0
+offset_bottom = -174.0
+pivot_offset = Vector2(33, 75)
+flat = true
+
+[node name="Line2D3" type="Line2D" parent="." unique_id=744621824]
+position = Vector2(454, 404)
+points = PackedVector2Array(0, 0, 0, 0)
+default_color = Color(1, 0, 0, 1)
+script = ExtResource("1_4vkq6")
+
+[node name="Button1" type="Button" parent="Line2D3" unique_id=1461525905]
+offset_left = -36.0
+offset_top = -39.0
+offset_right = 33.0
+offset_bottom = 103.0
+pivot_offset = Vector2(40, 69)
+flat = true
+
+[node name="Button2" type="Button" parent="Line2D3" unique_id=13460215]
+offset_left = -195.0
+offset_top = -318.0
+offset_right = -126.0
+offset_bottom = -176.0
+pivot_offset = Vector2(32, 68)
+flat = true
+
+[node name="Line2D4" type="Line2D" parent="." unique_id=137186474]
+position = Vector2(593, 404)
+points = PackedVector2Array(0, 0, 0, 0)
+default_color = Color(1, 1, 0, 1)
+script = ExtResource("1_4vkq6")
+
+[node name="Button1" type="Button" parent="Line2D4" unique_id=987624549]
+offset_left = -38.0
+offset_top = -38.0
+offset_right = 31.0
+offset_bottom = 104.0
+pivot_offset = Vector2(36, 72)
+flat = true
+
+[node name="Button2" type="Button" parent="Line2D4" unique_id=1735020879]
+offset_left = -196.0
+offset_top = -316.0
+offset_right = -127.0
+offset_bottom = -174.0
+pivot_offset = Vector2(38, 68)
+flat = true
+metadata/_edit_use_anchors_ = true

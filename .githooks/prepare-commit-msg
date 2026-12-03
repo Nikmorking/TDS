@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Автоматически придумывает сообщение коммита по staged-изменениям.
+
+Использует уже настроенный `opencode run` (отдельный API-ключ не нужен).
+Если модель недоступна — fallback на простой генератор по именам файлов.
+
+Подключение:
+    git config core.hooksPath .githooks
+"""
+
+import json
+import os
+import re
+import subprocess
+import sys
+
+MAX_DIFF_CHARS = 14000
+MAX_MSG_CHARS = 100
+
+
+def git(*args):
+    result = subprocess.run(
+        ["git", *args],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.DEVNULL,
+        text=True,
+        check=False,
+    )
+    return result.stdout if result.returncode == 0 else ""
+
+
+def config(key, default=""):
+    return git("config", "--get", key).strip() or default
+
+
+def meaningful_text(path):
+    """True, если в файле сообщения уже есть текст (не считая комментариев)."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            lines = f.readlines()
+    except OSError:
+        return False
+    return any(line.strip() and not line.lstrip().startswith("#") for line in lines)
+
+
+def collect_diff():
+    name_status = git("diff", "--cached", "--name-status").strip()
+    patch = git("diff", "--cached", "--unified=2", "--no-ext-diff").strip()
+    if not name_status:
+        return None, None
+    if len(patch) > MAX_DIFF_CHARS:
+        patch = patch[:MAX_DIFF_CHARS] + "\n... [diff обрезан]"
+    return name_status, patch
+
+
+def ask_model(name_status, patch, lang):
+    model = os.environ.get("COMMIT_MODEL") or config("commitmsg.model", "opencode/big-pickle")
+    timeout = int(os.environ.get("COMMIT_MSG_TIMEOUT", "30"))
+
+    ru = lang != "en"
+    examples = (
+        "Исправление колизий стен по мешам + плагин LiveProbe для проверок\n"
+        "Мусорка не заполняется после уборки; число кусков в мини-игре = kol_musor\n"
+        "Переписана мини-игра уборки мусора: перетаскивание, пакет, счётчик, отмена"
+        if ru
+        else "Fix wall collisions using meshes\nRework trash minigame: dragging, bag, counter"
+    )
+    prompt = (
+        (
+            "Придумай одно короткое сообщение коммита для Godot-проекта Blood and Run.\n"
+            "Правила: одна строка, до 72 символов, без кавычек и markdown, только само сообщение.\n"
+            "Отразь суть изменений, а не просто список файлов. Пиши на русском.\n"
+            "Стиль как в истории коммитов репозитория:\n"
+        )
+        if ru
+        else (
+            "Write one short commit message for a Godot game repo.\n"
+            "Rules: single line, under 72 chars, no quotes or markdown, just the message.\n"
+            "Describe the intent, not just file names. Write in English.\n"
+            "Style like existing commits:\n"
+        )
+    )
+    prompt += examples + "\n\nСписок изменений (status + файл):\n" + name_status + "\n\nDiff:\n" + patch
+
+    cmd = [
+        "opencode", "run",
+        "--archived",
+        "--model", model,
+        "--format", "json",
+        prompt,
+    ]
+    try:
+        result = subprocess.run(
+            cmd,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL,
+            text=True,
+            timeout=timeout,
+            check=False,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return ""
+
+    text = ""
+    for line in result.stdout.splitlines():
+        try:
+            obj = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if obj.get("type") == "text":
+            part = obj.get("part") or {}
+            text += part.get("text", "")
+    return clean_message(text)
+
+
+def clean_message(raw):
+    if not raw:
+        return ""
+    text = raw.strip()
+    text = re.sub(r"^```[a-zA-Z]*\s*|\s*```$", "", text).strip()
+    text = text.strip("\"'`")
+    for line in text.splitlines():
+        line = line.strip().lstrip("-*# ").strip()
+        if line:
+            text = line
+            break
+    text = re.sub(r"\s+", " ", text).strip()
+    return text[:MAX_MSG_CHARS].strip()
+
+
+def fallback_message(name_status, lang):
+    lines = [line for line in name_status.splitlines() if line.strip() and not line.startswith("?")]
+    verbs = {"A": "Добавлены", "M": "Обновлены", "D": "Удалены", "R": "Переименованы"}
+    groups = {}
+    for line in lines:
+        parts = line.split("\t")
+        status = parts[0][0] if parts else "M"
+        path = parts[-1]
+        groups.setdefault(status, []).append(os.path.basename(path) or path)
+
+    if lang == "en":
+        verbs = {"A": "Add", "M": "Update", "D": "Remove", "R": "Rename"}
+        chunks = [f"{verbs.get(s, 'Update')}: {', '.join(names[:3])}" for s, names in groups.items()]
+    else:
+        chunks = [f"{verbs.get(s, 'Обновлены')}: {', '.join(names[:3])}" for s, names in groups.items()]
+    return "; ".join(chunks)[:MAX_MSG_CHARS].strip()
+
+
+def main():
+    if len(sys.argv) < 2:
+        return 0
+    msg_file = sys.argv[1]
+    source = sys.argv[2] if len(sys.argv) > 2 else ""
+
+    # Не трогаем готовые сообщения: -m "текст", merge, squash, amend и т.п.
+    if source in ("merge", "squash", "commit"):
+        return 0
+    if os.environ.get("NO_AUTO_COMMIT"):
+        return 0
+    if source == "message" and meaningful_text(msg_file):
+        return 0
+
+    name_status, patch = collect_diff()
+    if not name_status:
+        return 0
+
+    lang = config("commitmsg.lang", "ru")
+    message = ask_model(name_status, patch, lang) or fallback_message(name_status, lang)
+    if not message:
+        return 0
+
+    with open(msg_file, "w", encoding="utf-8") as f:
+        f.write(message + "\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
