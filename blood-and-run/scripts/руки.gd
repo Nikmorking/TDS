@@ -237,9 +237,12 @@ func _colling():
 					add_in_hand.rpc( "snack")
 					kasa.vzat_snack.rpc()
 			pass
-		elif col.name == "schitok" or col.name == "musorka3":
+		elif col.name == "musorka3":
 			get_node("Timer3").start()
 			Global.target = col.get_parent().get_path()
+		elif col.name == "schitok":
+			get_node("Timer3").start()
+			Global.target = col.get_path()
 		
 	elif col.is_class("RigidBody3D"):
 		if !col.freeze:

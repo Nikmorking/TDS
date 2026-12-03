@@ -13,6 +13,7 @@ func add():
 		Global.esc()
 		hide()
 		Global.win_minigame.emit("schitok")
+		Global.light_off()
 		Global.mini_game = false
 
 
