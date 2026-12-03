@@ -17,6 +17,10 @@ func add():
 		Global.win_minigame.emit("schitok")
 		queue_free()
 
+
+func start():
+	show()
+	Global.stop()
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
 	pass

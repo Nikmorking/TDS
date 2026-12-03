@@ -35,6 +35,11 @@ var ekran: MeshInstance3D
 var mat: StandardMaterial3D
 var knopka: MeshInstance3D
 
+func stop():
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+	isOnMenu = true
+
+
 @rpc("any_peer", "call_local")
 func light_off():
 	_light_off.emit()

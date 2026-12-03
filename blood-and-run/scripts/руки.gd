@@ -27,18 +27,19 @@ var aim = false
 var pr = false
 
 func _on_timer_3_timeout() -> void:
-	if is_rem and pr:
 		#$"../game_ui".remont()
 		var target = get_tree().root.get_node_or_null(Global.target) if Global.target else null
-		if target:
+		if !target: return
+		print(target.get_class())
+		if target.mini_type == "Musorka":
 			var bin = target.get_parent()
 			if bin and bin.has_method("pochin"):
 				# Сколько кусков мусора в баке — столько и в мини-игре
-				$"../minigame_musor".need_colstvo = max(1, int(bin.get("kol_musor")))
-		$"../minigame_musor".start()
-	else:
-		$"../game_ui".off()
-	pass # Replace with function body.
+				$"../minigame_musor".need_colstvo = max(1, int(bin.get("kol_musor")))	
+			$"../minigame_musor".start()
+		elif target.mini_type == "Schitok":
+			$"../minigame_schitok".start()
+		pass # Replace with function body.
 
 func stav_to()->Node:
 				var stav = [obj.named, obj.global_position]
@@ -238,6 +239,7 @@ func _colling():
 			pass
 		elif col.name == "schitok" or col.name == "musorka3":
 			get_node("Timer3").start()
+			print(col.mini_type)
 			Global.target = col.get_path()
 		
 	elif col.is_class("RigidBody3D"):

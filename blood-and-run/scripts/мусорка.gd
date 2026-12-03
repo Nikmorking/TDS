@@ -1,5 +1,6 @@
 extends Area3D
 
+var mini_type = "Musorka"
 var kol_musor = 0
 var mus = load("res://Расходники/rigid_body_3d.tscn")
 @export var maxim = 7
