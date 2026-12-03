@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://x71wn3l31m2k"]
 
 [ext_resource type="Script" uid="uid://cc4vq7cr8pd4r" path="res://scripts/line_2d.gd" id="1_4vkq6"]
+[ext_resource type="Script" uid="uid://bvsj0c774lyg5" path="res://scripts/minigame_schitok.gd" id="1_jv6f5"]
 
 [node name="minigame_schitok" type="Control" unique_id=929253845]
 layout_mode = 3
@@ -9,6 +10,7 @@ offset_left = 11.0
 offset_top = 3.0
 offset_right = 1167.0
 offset_bottom = 656.0
+script = ExtResource("1_jv6f5")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=741522787]
 layout_mode = 0
@@ -80,7 +82,7 @@ points = PackedVector2Array(0, 0, 0, 0)
 default_color = Color(0, 0, 1, 1)
 script = ExtResource("1_4vkq6")
 
-[node name="Button" type="Button" parent="Line2D" unique_id=1522844104]
+[node name="Button1" type="Button" parent="Line2D" unique_id=1522844104]
 offset_left = -36.0
 offset_top = -39.0
 offset_right = 33.0
@@ -102,7 +104,7 @@ points = PackedVector2Array(0, 0, 0, 0)
 default_color = Color(0.19641912, 1, 0, 1)
 script = ExtResource("1_4vkq6")
 
-[node name="Button" type="Button" parent="Line2D2" unique_id=910790672]
+[node name="Button1" type="Button" parent="Line2D2" unique_id=910790672]
 offset_left = -33.0
 offset_top = -37.0
 offset_right = 36.0
@@ -124,7 +126,7 @@ points = PackedVector2Array(0, 0, 0, 0)
 default_color = Color(1, 0, 0, 1)
 script = ExtResource("1_4vkq6")
 
-[node name="Button" type="Button" parent="Line2D3" unique_id=1461525905]
+[node name="Button1" type="Button" parent="Line2D3" unique_id=1461525905]
 offset_left = -36.0
 offset_top = -39.0
 offset_right = 33.0
@@ -146,7 +148,7 @@ points = PackedVector2Array(0, 0, 0, 0)
 default_color = Color(1, 1, 0, 1)
 script = ExtResource("1_4vkq6")
 
-[node name="Button" type="Button" parent="Line2D4" unique_id=987624549]
+[node name="Button1" type="Button" parent="Line2D4" unique_id=987624549]
 offset_left = -38.0
 offset_top = -38.0
 offset_right = 31.0

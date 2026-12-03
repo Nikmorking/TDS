@@ -13,17 +13,22 @@ var now_play = \"work\"
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Global.connect(\"_light_off\", change)
+	Global.win_minigame.connect(change)
 	pass # Replace with function body.
 
-func change():
+
+func change(str:String):
+	if str != \"schitok\": return
 	if now_play == 'work':
 		$work.stop()
 		$no_work.play()
 		now_play = 'no_work'
+		Global.light_off()
 	else:
 		$work.play()
 		$no_work.stop()
 		now_play = 'work'
+		Global.light_off()
 	pass
 
 

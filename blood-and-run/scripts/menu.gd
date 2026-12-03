@@ -62,7 +62,6 @@ func cont():
 	Global.esc()
 	Global.end_dialog.emit()
 	$Close.play()
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	get_parent().get_node("game_ui").show()
 	hide()
 	for i in $"../Dialog/VBoxContainer/MarginContainer/ScrollContainer/VBoxContainer".get_children():

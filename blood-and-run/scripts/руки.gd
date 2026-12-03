@@ -239,6 +239,7 @@ func _colling():
 		elif col.name == "schitok" or col.name == "musorka3":
 			get_node("Timer3").start()
 			Global.target = col.get_path()
+		
 	elif col.is_class("RigidBody3D"):
 		if !col.freeze:
 			await get_tree().create_timer(0.05).timeout

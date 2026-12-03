@@ -28,6 +28,7 @@ signal end_dialog
 signal start_dialog
 signal nav_door 
 signal translate 
+signal win_minigame
 
 
 var ekran: MeshInstance3D
@@ -100,6 +101,7 @@ func syn_players(player_s):
 	_syn_players.emit(players[0].back(), players[1].back())
 
 func esc():
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	get_tree().paused = false
 	isOnMenu = false
 
