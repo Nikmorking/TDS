@@ -16,7 +16,7 @@
 [ext_resource type="Material" uid="uid://bejhlsnvd5uqh" path="res://mater/black.tres" id="14_bawi3"]
 [ext_resource type="Shader" uid="uid://lrkou54p0qqo" path="res://mater/monit.gdshader" id="14_dlnaw"]
 [ext_resource type="Shader" uid="uid://c70wtf0jijs7x" path="res://mater/visual_shader.tres" id="15_3dp1s"]
-[ext_resource type="Material" uid="uid://d1x0a0o2fqsym" path="res://mater/red.tres" id="17_qxx78"]
+[ext_resource type="PackedScene" uid="uid://be7ycqrpowasl" path="res://Models/radio.tscn" id="16_78bpj"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_cfvsp"]
 size = Vector3(2.2872314, 1.0596924, 2.8095398)
@@ -624,8 +624,8 @@ shadow_mesh = SubResource("ArrayMesh_a3k55")
 [node name="Table" type="Node3D" unique_id=1041556568]
 
 [node name="Radio" type="CSGBox3D" parent="." unique_id=725884377]
-transform = Transform3D(-4.371118e-08, 0, 0.9999965, 0, 1, 0, -0.9999965, 0, -4.371118e-08, -22.61944, -0.1759361, -15.125131)
-size = Vector3(3.6212225, 0.7618184, 0.66064453)
+transform = Transform3D(-4.371118e-08, 0, 0.9999965, 0, 1, 0, -0.9999965, 0, -4.371118e-08, -22.436491, 0.016013235, -14.849651)
+size = Vector3(2.2335272, 0.80848414, 0.93859863)
 script = ExtResource("1_kae8l")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Radio" unique_id=1873829786]
@@ -643,17 +643,17 @@ transform = Transform3D(0.9999852, 0, -6.465939e-13, 0, 1, 0, 6.465939e-13, 0, 0
 shape = SubResource("BoxShape3D_cfvsp")
 
 [node name="E" type="Sprite3D" parent="Radio" unique_id=758809380]
-transform = Transform3D(0.35, 0, -1.0658141e-14, 0, 0.5, 0, 7.1054274e-15, 0, 0.49999997, 0.688673, 1.716245, 0.23306465)
+transform = Transform3D(0.23514064, 0, -0.17936592, 0, 0.3495684, 0, 0.12174997, 0, 0.3464166, 0.48441792, 1.3982393, 0.07446289)
 visible = false
 texture = ExtResource("3_rk3qh")
 
 [node name="Alan" type="Sprite3D" parent="Radio" unique_id=480513659]
-transform = Transform3D(0.099999994, 0, -2.220446e-15, 0, 0.1, 0, 2.220446e-15, 0, 0.099999994, 0.688673, 1.716245, 0.23306465)
+transform = Transform3D(0.08886408, 0, -0.045860287, 0, 0.099999994, 0, 0.045860287, 0, 0.08886408, 0.41158867, 1.379032, 0.16450882)
 visible = false
 texture = ExtResource("4_myvrn")
 
 [node name="Friend" type="Sprite3D" parent="Radio" unique_id=1333035930]
-transform = Transform3D(0.099999994, 0, -2.220446e-15, 0, 0.1, 0, 2.220446e-15, 0, 0.099999994, 0.688673, 1.716245, 0.23306465)
+transform = Transform3D(0.084867634, 0, -0.05289123, 0, 0.07000001, 0, 0.05289123, 0, 0.084867634, 0.4272604, 1.395, 0.07727623)
 visible = false
 texture = ExtResource("5_jrmna")
 
