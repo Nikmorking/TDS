@@ -32,7 +32,6 @@ func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and not event.is_pressed():
 			if tek == need and dragenable:
 				dragenable = false
-				get_parent().add()
 			elif dragging:
 				points[1] = points[0]
 			dragging = false
