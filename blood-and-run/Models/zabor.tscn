@@ -44,10 +44,10 @@ shadow_mesh = SubResource("ArrayMesh_24ygd")
 
 [node name="zabor" unique_id=37255250 instance=ExtResource("1_kihmm")]
 
-[node name="Cube_001" parent="." index="0" unique_id=276719076]
+[node name="Cube_001" parent="." index="0" unique_id=117829921]
 material_override = SubResource("StandardMaterial3D_fkn5g")
 
-[node name="Плоскость" parent="." index="1" unique_id=201250087]
+[node name="Плоскость" parent="." index="1" unique_id=1874438935]
 material_override = SubResource("StandardMaterial3D_hdvnh")
 
 [node name="Плоскость2" type="MeshInstance3D" parent="." index="2" unique_id=2029085485]

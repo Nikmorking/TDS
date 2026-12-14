@@ -582,7 +582,7 @@ shape = SubResource("CapsuleShape3D_w5m4x")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7567298, -0.034546614)
 attributes = SubResource("CameraAttributesPractical_173o4")
 current = true
-far = 40.0
+far = 56.0
 
 [node name="game_ui" type="Control" parent="Camera3D" unique_id=717445556]
 layout_mode = 3
