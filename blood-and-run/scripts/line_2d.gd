@@ -7,10 +7,10 @@ var dragenable = true
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	$Button1.button_down.connect(press.bind("Button1"))
-	$Button2.button_down.connect(press.bind("Button2"))
-	$Button2.mouse_entered.connect(get_.bind(2))
-	$Button1.mouse_entered.connect(get_.bind(1))
+	$down1/Button1.button_down.connect(press.bind("down1"))
+	$up2/Button2.button_down.connect(press.bind("up2"))
+	$up2/Button2.mouse_entered.connect(get_.bind(2))
+	$down1/Button1.mouse_entered.connect(get_.bind(1))
 	pass # Replace with function body.
 
 func _process(delta: float) -> void:
@@ -32,6 +32,7 @@ func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and not event.is_pressed():
 			if tek == need and dragenable:
 				dragenable = false
+				get_parent().add()
 			elif dragging:
 				points[1] = points[0]
 			dragging = false

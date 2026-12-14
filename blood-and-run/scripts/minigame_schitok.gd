@@ -7,8 +7,8 @@ var schot = 0
 var pos_x = []
 
 func _ready() -> void:
-	for i in $Node.get_children():
-		pos_x.append(i.get_node("Button1").global_position.x)
+	for i in get_children():
+		pos_x.append(i.get_node("down1").global_position.x)
 
 func add():
 	schot +=1
@@ -22,11 +22,10 @@ func add():
 
 
 func start():
-	for i in $Node.get_children():
-		pos_x.shuffle()
-		i.global_position.x = pos_x[0]
-		i.get_node("Button1").global_position.x = pos_x[0]
-		pos_x.remove_at(0)
+	pos_x.shuffle()
+	print(pos_x)
+	for i in get_children().size():
+		get_child(i).get_node("down1").global_position.x = pos_x[i]
 	show()
 	Global.stop()
 	Global.mini_game = true
