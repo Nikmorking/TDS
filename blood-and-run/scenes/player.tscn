@@ -25,6 +25,7 @@
 [ext_resource type="PackedScene" uid="uid://dmc22ysm5wxdw" path="res://scenes/menu.tscn" id="20_31cv2"]
 [ext_resource type="PackedScene" uid="uid://dbbxrfoqjd3ae" path="res://dialog/control.tscn" id="23_l71n6"]
 [ext_resource type="Texture2D" uid="uid://cvn643y4b6o27" path="res://icons/разговор.png" id="25_ujl30"]
+[ext_resource type="Shader" uid="uid://dd5k2aba3pmfd" path="res://mater/psx.gdshader" id="28_pf23h"]
 [ext_resource type="PackedScene" uid="uid://daotjxau714ps" path="res://scenes/minigame_musor.tscn" id="29_wqfne"]
 [ext_resource type="PackedScene" uid="uid://x71wn3l31m2k" path="res://scenes/minigame_schitok.tscn" id="30_wnwbv"]
 
@@ -556,6 +557,12 @@ viewport_path = NodePath("Sprite3D/SubViewport")
 [sub_resource type="LabelSettings" id="LabelSettings_f1ej7"]
 font_size = 24
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dt7fs"]
+shader = ExtResource("28_pf23h")
+shader_parameter/pixel_size = 3
+shader_parameter/color_levels = 46.026002091235
+shader_parameter/dither_strength = 0.5430000257925
+
 [node name="Player" type="CharacterBody3D" unique_id=565194940]
 collision_layer = 4097
 collision_mask = 4097
@@ -902,6 +909,13 @@ offset_right = 40.0
 offset_bottom = 23.0
 text = "Niki"
 label_settings = SubResource("LabelSettings_f1ej7")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1085281188]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1722653451]
+material = SubResource("ShaderMaterial_dt7fs")
+offset_right = 1150.0
+offset_bottom = 651.0
 
 [connection signal="timeout" from="Camera3D/game_ui/Timer" to="Camera3D/game_ui" method="_on_timer_timeout"]
 [connection signal="animation_finished" from="Camera3D/руки/SpringArm3D/AnimationPlayer" to="Camera3D/руки" method="_on_animation_player_animation_finished"]
