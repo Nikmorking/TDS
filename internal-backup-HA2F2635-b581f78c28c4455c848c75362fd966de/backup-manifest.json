@@ -1,0 +1,1711 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "userDataIncluded": false,
+  "superIncluded": false,
+  "profile": {
+    "profileId": "tb710fu-9008-495",
+    "model": "TB710FU",
+    "androidBuild": "TB710FU_CN_OPEN_USER_Q00019.0_A16_ZUXOS_1.5.04.495_ST_260728",
+    "hardwareId": "003050E100400000"
+  },
+  "identity": {
+    "androidSerial": "HA2F2635",
+    "socSerialDecimal": "2286029997",
+    "busSerialHex": "88420CAD",
+    "model": "TB710FU",
+    "firmware": {
+      "displayId": "TB710FU_CN_OPEN_USER_Q00019.0_A16_ZUXOS_1.5.04.495_ST_260728",
+      "buildFingerprint": "Lenovo/TB710FU_PRC/TB710FU:16/BP2A.250605.031.A3/ZUXOS_1.5.04.495_260728_PRC:user/release-keys",
+      "androidRelease": "16",
+      "securityPatch": "2026-07-05",
+      "androidReportedBootloaderState": "Locked"
+    },
+    "hasInitialSaharaProof": true
+  },
+  "luns": [
+    {
+      "lun": 0,
+      "sectorSize": 4096,
+      "totalSectors": 61390848,
+      "diskGuid": "4CDFACE3-8732-882F-8482-4E072AC15690",
+      "sourceFingerprint": "5BA2E96EDF2632FE62638F2455A8945F2FCE2F48BC9E26D8472B0213ABB7717D",
+      "partitions": [
+        {
+          "number": 1,
+          "name": "proinfo",
+          "typeGuid": "1DFD76D9-7E4F-434B-9DC6-28F9C983CD91",
+          "partUuid": "20A24D0E-8155-575E-E734-AEED220D042C",
+          "startSector": 6,
+          "sectorCount": 768,
+          "attributes": 0
+        },
+        {
+          "number": 2,
+          "name": "lenovolock",
+          "typeGuid": "CBFB84FE-2179-43E2-BCAF-49C5CD50F79B",
+          "partUuid": "49C374D3-D413-04FD-15E4-34B7146A99B6",
+          "startSector": 774,
+          "sectorCount": 128,
+          "attributes": 0
+        },
+        {
+          "number": 3,
+          "name": "ssd",
+          "typeGuid": "2C86E742-745E-4FDD-BFD8-B6A7AC638772",
+          "partUuid": "BBB1F53F-A8B7-31A6-378D-A74993E78D11",
+          "startSector": 902,
+          "sectorCount": 2,
+          "attributes": 0
+        },
+        {
+          "number": 4,
+          "name": "persist",
+          "typeGuid": "6C95E238-E343-4BA8-B489-8681ED22AD0B",
+          "partUuid": "E8BF2B68-2039-F332-C1EC-E5270B7E4708",
+          "startSector": 904,
+          "sectorCount": 8192,
+          "attributes": 0
+        },
+        {
+          "number": 5,
+          "name": "misc",
+          "typeGuid": "82ACC91F-357C-4A68-9C8F-689E1B1A23A1",
+          "partUuid": "B8D085CD-EBDD-064E-A0E6-B37CEEAC2812",
+          "startSector": 9096,
+          "sectorCount": 256,
+          "attributes": 0
+        },
+        {
+          "number": 6,
+          "name": "keystore",
+          "typeGuid": "DE7D4029-0F5B-41C8-AE7E-F6C023A02B33",
+          "partUuid": "51585223-DB97-691D-3381-1B8AB673CD10",
+          "startSector": 9352,
+          "sectorCount": 128,
+          "attributes": 0
+        },
+        {
+          "number": 7,
+          "name": "frp",
+          "typeGuid": "91B72D4D-71E0-4CBF-9B8E-236381CFF17A",
+          "partUuid": "B11BF2B3-3627-BE42-3F22-93CCA9817E1B",
+          "startSector": 9480,
+          "sectorCount": 128,
+          "attributes": 0
+        },
+        {
+          "number": 8,
+          "name": "super",
+          "typeGuid": "89A12DE1-5E41-4CB3-8B4C-B1441EB5DA38",
+          "partUuid": "E82F5DCC-3E6D-89B8-39AF-AC4905A168C2",
+          "startSector": 9608,
+          "sectorCount": 4980736,
+          "attributes": 0
+        },
+        {
+          "number": 9,
+          "name": "vbmeta_system_a",
+          "typeGuid": "1344859D-3A6A-4C14-A316-9E696B3A5400",
+          "partUuid": "3FE74CC9-5BFC-A2A6-43F2-858269DE3AE4",
+          "startSector": 4990344,
+          "sectorCount": 16,
+          "attributes": 1154047404513689600
+        },
+        {
+          "number": 10,
+          "name": "vbmeta_system_b",
+          "typeGuid": "FE3AB853-5B66-4D4A-BF85-8D90AF1C2C4A",
+          "partUuid": "C5037247-A839-F41E-54D4-1E2A4D558612",
+          "startSector": 4990360,
+          "sectorCount": 16,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 11,
+          "name": "metadata",
+          "typeGuid": "988A98C9-2910-4123-AAEC-1CF6B1BC28F9",
+          "partUuid": "9FA97215-1682-4A46-C6F7-FECC831A88E0",
+          "startSector": 4990376,
+          "sectorCount": 16384,
+          "attributes": 0
+        },
+        {
+          "number": 12,
+          "name": "rawdump",
+          "typeGuid": "66C9B323-F7FC-48B6-BF96-6F32E335A428",
+          "partUuid": "1B61BCE5-B58C-A5E8-447D-71FD227C9E18",
+          "startSector": 5006760,
+          "sectorCount": 65536,
+          "attributes": 0
+        },
+        {
+          "number": 13,
+          "name": "pstoredump",
+          "typeGuid": "71D24153-E4E2-4275-815C-08E10959803B",
+          "partUuid": "D509BCCB-62EE-FADD-7C20-E421DCF169B6",
+          "startSector": 5072296,
+          "sectorCount": 32768,
+          "attributes": 0
+        },
+        {
+          "number": 14,
+          "name": "userdata",
+          "typeGuid": "1B81E7E6-F50D-419B-A739-2AEEF8DA3335",
+          "partUuid": "FC131452-AC33-39B4-FCA5-9BFA8BC80AAA",
+          "startSector": 5105064,
+          "sectorCount": 56285779,
+          "attributes": 0
+        }
+      ]
+    },
+    {
+      "lun": 1,
+      "sectorSize": 4096,
+      "totalSectors": 5120,
+      "diskGuid": "33175984-9C9C-3933-0BA0-BF3C20651B03",
+      "sourceFingerprint": "699228255F738C47D670178A4FE8520E0CF445ED25EECB1D3AF0B8827F62E1D4",
+      "partitions": [
+        {
+          "number": 1,
+          "name": "xbl_a",
+          "typeGuid": "DEA0BA2C-CBDD-4805-B4F9-F428251C3E98",
+          "partUuid": "C48EDE4C-B4E7-222F-ED84-A9DD9F6ACD1F",
+          "startSector": 6,
+          "sectorCount": 896,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 2,
+          "name": "xbl_config_a",
+          "typeGuid": "5A325AE4-4276-B66D-0ADD-3494DF27706A",
+          "partUuid": "ADAEEE94-264A-CBB6-7E18-15CEC73AB3A4",
+          "startSector": 902,
+          "sectorCount": 60,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 3,
+          "name": "multiimgqti_a",
+          "typeGuid": "846C6F05-EB46-4C0A-A1A3-3648EF3F9D0E",
+          "partUuid": "E510A201-15AE-B411-D010-DBE544DD80D1",
+          "startSector": 962,
+          "sectorCount": 8,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 4,
+          "name": "multiimgoem_a",
+          "typeGuid": "E126A436-757E-42D0-8D19-0F362F7A62B8",
+          "partUuid": "1EBB7606-EE10-5833-5960-DA3329344460",
+          "startSector": 970,
+          "sectorCount": 8,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 5,
+          "name": "apdp",
+          "typeGuid": "E6E98DA2-E22A-4D12-AB33-169E7DEAA507",
+          "partUuid": "CC03F4FF-4FA0-00CC-F711-25AB411CFC2A",
+          "startSector": 978,
+          "sectorCount": 64,
+          "attributes": 0
+        }
+      ]
+    },
+    {
+      "lun": 2,
+      "sectorSize": 4096,
+      "totalSectors": 5120,
+      "diskGuid": "4FCCF47F-9B14-002C-11A0-AD43FC073044",
+      "sourceFingerprint": "0A9EAA63F221D1949DE077ED15665FEA5F6C80D001F59996039806BC7976720C",
+      "partitions": [
+        {
+          "number": 1,
+          "name": "xbl_b",
+          "typeGuid": "DEA0BA2C-CBDD-4805-B4F9-F428251C3E98",
+          "partUuid": "87928642-A24B-8734-EBA7-66ABE4C3A9F7",
+          "startSector": 6,
+          "sectorCount": 896,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 2,
+          "name": "xbl_config_b",
+          "typeGuid": "5A325AE4-4276-B66D-0ADD-3494DF27706A",
+          "partUuid": "97DBA04B-762A-DCF5-91D8-DD3E3BCE8F87",
+          "startSector": 902,
+          "sectorCount": 60,
+          "attributes": 0
+        },
+        {
+          "number": 3,
+          "name": "multiimgqti_b",
+          "typeGuid": "846C6F05-EB46-4C0A-A1A3-3648EF3F9D0E",
+          "partUuid": "B85EE198-A2AF-B142-BCC9-91F2B75F0C97",
+          "startSector": 962,
+          "sectorCount": 8,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 4,
+          "name": "multiimgoem_b",
+          "typeGuid": "E126A436-757E-42D0-8D19-0F362F7A62B8",
+          "partUuid": "A8AE7512-C5C8-AA51-0CE3-43EC7837EE07",
+          "startSector": 970,
+          "sectorCount": 8,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 5,
+          "name": "apdpb",
+          "typeGuid": "E6E98DA2-E22A-4D12-AB33-169E7DEAA507",
+          "partUuid": "4516D4DE-8A16-DF43-8D7A-16EAD02E5C2D",
+          "startSector": 978,
+          "sectorCount": 64,
+          "attributes": 0
+        }
+      ]
+    },
+    {
+      "lun": 3,
+      "sectorSize": 4096,
+      "totalSectors": 8192,
+      "diskGuid": "34F5E7CF-96AF-E673-FD1D-BBEEF48EB9FD",
+      "sourceFingerprint": "5C0C3DF6E7A9BC57832BE1C2B109489448E19563E7361BA5D8F5F328DA6883D1",
+      "partitions": [
+        {
+          "number": 1,
+          "name": "ALIGN_TO_128K_1",
+          "typeGuid": "FDE1604B-D68B-4BD4-973D-962AE7A1ED88",
+          "partUuid": "029A7D72-D6D5-B2AD-AB24-35335EBCB68F",
+          "startSector": 6,
+          "sectorCount": 26,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 2,
+          "name": "cdt",
+          "typeGuid": "A19F205F-CCD8-4B6D-8F1E-2D9BC24CFFB1",
+          "partUuid": "1F5D6177-2FD2-9699-3D51-13DD2E97CFD4",
+          "startSector": 32,
+          "sectorCount": 32,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 3,
+          "name": "ddr",
+          "typeGuid": "20A0C19C-286A-42FA-9CE7-F64C3226A794",
+          "partUuid": "951C8F91-7CB5-6155-21E7-1C2D745522A7",
+          "startSector": 64,
+          "sectorCount": 256,
+          "attributes": 1152921504606846976
+        }
+      ]
+    },
+    {
+      "lun": 4,
+      "sectorSize": 4096,
+      "totalSectors": 1048576,
+      "diskGuid": "7778A2E5-BE92-571A-112D-514BACF9C0A8",
+      "sourceFingerprint": "1636930F4DD382EF367842039327C23164AB53726EF97202F28FD746A262B9C6",
+      "partitions": [
+        {
+          "number": 1,
+          "name": "uefi_a",
+          "typeGuid": "400FFDCD-22E0-47E7-9A23-F16ED9382388",
+          "partUuid": "F5DF1C1E-75DA-5B08-BE9D-431CDAE3795B",
+          "startSector": 6,
+          "sectorCount": 1280,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 2,
+          "name": "aop_a",
+          "typeGuid": "D69E90A5-4CAB-0071-F6DF-AB977F141A7F",
+          "partUuid": "A791D313-0FBD-17D4-48F4-4AF7FECF4488",
+          "startSector": 1286,
+          "sectorCount": 128,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 3,
+          "name": "aop_config_a",
+          "typeGuid": "3D12F234-C882-4B46-A20C-17D52C8FC03D",
+          "partUuid": "8750A645-2686-3DB0-4F08-849645B53D1B",
+          "startSector": 1414,
+          "sectorCount": 128,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 4,
+          "name": "tz_a",
+          "typeGuid": "A053AA7F-40B8-4B1C-BA08-2F68AC71A4F4",
+          "partUuid": "9F5305FE-5863-5E00-CA6F-A5EE4732F35E",
+          "startSector": 1542,
+          "sectorCount": 1024,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 5,
+          "name": "hyp_a",
+          "typeGuid": "E1A6A689-0C8D-4CC6-B4E8-55A4320FBD8A",
+          "partUuid": "246ABD24-507D-F188-BBB4-1D55B05995D6",
+          "startSector": 2566,
+          "sectorCount": 2048,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 6,
+          "name": "modem_a",
+          "typeGuid": "EBD0A0A2-B9E5-4433-87C0-68B6B72699C7",
+          "partUuid": "E8D5176E-FFDD-ED39-09E3-7D938921B85A",
+          "startSector": 4614,
+          "sectorCount": 89600,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 7,
+          "name": "bluetooth_a",
+          "typeGuid": "6CB747F1-C2EF-4092-ADD0-CA39F79C7AF4",
+          "partUuid": "F8410116-3F01-050B-DC25-04527074F2CA",
+          "startSector": 94214,
+          "sectorCount": 1024,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 8,
+          "name": "abl_a",
+          "typeGuid": "BD6928A1-4CE0-A038-4F3A-1495E3EDDFFB",
+          "partUuid": "053EFDD5-5BC7-3FD7-917F-14CC7FA9FBA8",
+          "startSector": 95238,
+          "sectorCount": 256,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 9,
+          "name": "dsp_a",
+          "typeGuid": "7EFE5010-2A1A-4A1A-B8BC-990257813512",
+          "partUuid": "100D2B36-5328-728A-6EDD-5CC6CA3DCFCD",
+          "startSector": 95494,
+          "sectorCount": 16384,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 10,
+          "name": "keymaster_a",
+          "typeGuid": "A11D2A7C-D82A-4C2F-8A01-1805240E6626",
+          "partUuid": "9456F695-FBE7-51C8-6F23-614B0F2E6D23",
+          "startSector": 111878,
+          "sectorCount": 128,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 11,
+          "name": "boot_a",
+          "typeGuid": "20117F86-E985-4357-B9EE-374BC1D8487D",
+          "partUuid": "1FDD4C19-F6FE-E145-86A9-A8DD225D6420",
+          "startSector": 112006,
+          "sectorCount": 24576,
+          "attributes": 33495522228568064
+        },
+        {
+          "number": 12,
+          "name": "devcfg_a",
+          "typeGuid": "F65D4B16-343D-4E25-AAFC-BE99B6556A6D",
+          "partUuid": "3E5A6741-92D0-D627-B015-2C0DE22C17A3",
+          "startSector": 136582,
+          "sectorCount": 32,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 13,
+          "name": "qupfw_a",
+          "typeGuid": "21D1219F-2ED1-4AB4-930A-41A16AE75F7F",
+          "partUuid": "DB03A2FE-97D6-1379-01A3-0DCC417CA3CF",
+          "startSector": 136614,
+          "sectorCount": 20,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 14,
+          "name": "vbmeta_a",
+          "typeGuid": "4B7A15D6-322C-42AC-8110-88B7DA0C5D77",
+          "partUuid": "B460F345-9F90-D657-B62B-325322880519",
+          "startSector": 136634,
+          "sectorCount": 16,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 15,
+          "name": "dtbo_a",
+          "typeGuid": "24D0D418-D31D-4D8D-AC2C-4D4305188450",
+          "partUuid": "9864DE79-180A-84B0-6470-BCC4B70E61FB",
+          "startSector": 136650,
+          "sectorCount": 6144,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 16,
+          "name": "uefisecapp_a",
+          "typeGuid": "BE8A7E08-1B7A-4CAE-993A-D5B7FB55B3C2",
+          "partUuid": "7BEBFF67-3863-61BE-0635-4A5994E580E6",
+          "startSector": 142794,
+          "sectorCount": 512,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 17,
+          "name": "imagefv_a",
+          "typeGuid": "17911177-C9E6-4372-933C-804B678E666F",
+          "partUuid": "FFA60DF4-6D1C-B96C-0EBA-F5A7BCE25979",
+          "startSector": 143306,
+          "sectorCount": 512,
+          "attributes": 19140298416324609
+        },
+        {
+          "number": 18,
+          "name": "shrm_a",
+          "typeGuid": "CB74CA22-2F0D-4B82-A1D6-C4213F348D73",
+          "partUuid": "38FDF7A2-6182-F708-BEB9-654D99C1E7EA",
+          "startSector": 143818,
+          "sectorCount": 64,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 19,
+          "name": "vm-bootsys_a",
+          "typeGuid": "7B034C58-8AFC-4974-9444-B03FBEE85236",
+          "partUuid": "FEA63440-9FB9-9D71-5ABB-DDA574F1217D",
+          "startSector": 143882,
+          "sectorCount": 137500,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 20,
+          "name": "cpucp_a",
+          "typeGuid": "1E8615BD-6D8C-41AD-B3EA-50E8BF40E43F",
+          "partUuid": "3567AF3C-D739-0F4B-3BB2-AE676BD8FCBB",
+          "startSector": 281382,
+          "sectorCount": 256,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 21,
+          "name": "featenabler_a",
+          "typeGuid": "741813D2-8C87-4465-8C69-032C771CCCE7",
+          "partUuid": "C5661C88-F15E-833C-1348-1E0EA20E8897",
+          "startSector": 281638,
+          "sectorCount": 32,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 22,
+          "name": "vendor_boot_a",
+          "typeGuid": "6D286A7F-9F1E-46B3-ACF4-96A0591FE66F",
+          "partUuid": "F5956EF8-E70A-5DFA-D274-66A93DC8962F",
+          "startSector": 281670,
+          "sectorCount": 24576,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 23,
+          "name": "qmcs",
+          "typeGuid": "358740B1-34BD-4E4C-9656-3454F0A8FDD9",
+          "partUuid": "93B76833-8C10-CDC1-C867-7C51AEED9AD2",
+          "startSector": 306246,
+          "sectorCount": 7680,
+          "attributes": 0
+        },
+        {
+          "number": 24,
+          "name": "qweslicstore_a",
+          "typeGuid": "7BAB3C93-5F73-4D02-B8CB-5B9F899D29A8",
+          "partUuid": "A234B82E-0196-292B-C2C3-2429EA025661",
+          "startSector": 313926,
+          "sectorCount": 64,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 25,
+          "name": "recovery_a",
+          "typeGuid": "D504D6DB-FA92-4853-B59E-C7F292E2EA19",
+          "partUuid": "5CA0DDDB-DC0D-80E7-B201-FA0C426D5D05",
+          "startSector": 313990,
+          "sectorCount": 25600,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 26,
+          "name": "xbl_ramdump_a",
+          "typeGuid": "0382F197-E41F-4E84-B18B-0B564AEAD875",
+          "partUuid": "1C8F8F6E-5B5F-DBE8-2A39-483DF757F06A",
+          "startSector": 339590,
+          "sectorCount": 512,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 27,
+          "name": "init_boot_a",
+          "typeGuid": "E5B0F3F7-6606-43DA-BCE1-84DC0A239DDD",
+          "partUuid": "6D398425-6CD4-1BA1-8206-316BB5C50EC5",
+          "startSector": 340102,
+          "sectorCount": 2048,
+          "attributes": 19140298416324608
+        },
+        {
+          "number": 28,
+          "name": "cpucp_dtb_a",
+          "typeGuid": "6C6018BC-4FBE-40C5-B148-4BCB1DB23748",
+          "partUuid": "A51A39C0-B7EA-DB5D-4F97-C18CDFEEBBB0",
+          "startSector": 342150,
+          "sectorCount": 16,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 29,
+          "name": "pvmfw_a",
+          "typeGuid": "F26E5B94-3EEC-489E-BDDA-0FFE33AB82A8",
+          "partUuid": "3414AE61-C970-87BE-5EC7-6CD67F7836FD",
+          "startSector": 342166,
+          "sectorCount": 256,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 30,
+          "name": "spuservice_a",
+          "typeGuid": "7184C01F-26D7-409F-8A49-EAE8EC949A7C",
+          "partUuid": "337C1980-3D9E-1C47-219D-5C043FFDDB40",
+          "startSector": 342422,
+          "sectorCount": 32,
+          "attributes": 1172061803023171584
+        },
+        {
+          "number": 31,
+          "name": "uefi_b",
+          "typeGuid": "9F234B5B-0EFB-4313-8E4C-0AF1F605536B",
+          "partUuid": "57CC1233-5CC2-4A8C-365B-30C9324D47E3",
+          "startSector": 342454,
+          "sectorCount": 1280,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 32,
+          "name": "aop_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "DBBAFCE8-052A-4CA1-4A3B-8035175C7E59",
+          "startSector": 343734,
+          "sectorCount": 128,
+          "attributes": 0
+        },
+        {
+          "number": 33,
+          "name": "aop_config_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "57730A07-1BE9-D423-F1A3-73BB86037297",
+          "startSector": 343862,
+          "sectorCount": 128,
+          "attributes": 0
+        },
+        {
+          "number": 34,
+          "name": "tz_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "285855EA-4F68-68CD-1363-DB98C13E15FC",
+          "startSector": 343990,
+          "sectorCount": 1024,
+          "attributes": 0
+        },
+        {
+          "number": 35,
+          "name": "hyp_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "C88144B4-3C9F-2851-9C90-A033E1AF15DA",
+          "startSector": 345014,
+          "sectorCount": 2048,
+          "attributes": 0
+        },
+        {
+          "number": 36,
+          "name": "modem_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "6FFFC1A2-3894-4A71-7F28-57DD6CCAC08E",
+          "startSector": 347062,
+          "sectorCount": 89600,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 37,
+          "name": "bluetooth_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "E3A14174-7903-20FF-D5F5-296BF6311890",
+          "startSector": 436662,
+          "sectorCount": 1024,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 38,
+          "name": "abl_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "B32A4FF2-3955-0D07-A2F0-31927F97AF16",
+          "startSector": 437686,
+          "sectorCount": 256,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 39,
+          "name": "dsp_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "1B870EC3-EBCF-9BD4-09AF-E654B0E3E4EB",
+          "startSector": 437942,
+          "sectorCount": 16384,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 40,
+          "name": "keymaster_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "71E8BEED-A318-6DB1-C87F-D25012130FBD",
+          "startSector": 454326,
+          "sectorCount": 128,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 41,
+          "name": "boot_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "D50D363F-22FD-BF30-CFFB-5DA4FFE9032D",
+          "startSector": 454454,
+          "sectorCount": 24576,
+          "attributes": 0
+        },
+        {
+          "number": 42,
+          "name": "devcfg_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "70DA40A7-266A-99DD-F163-9E0A5714751B",
+          "startSector": 479030,
+          "sectorCount": 32,
+          "attributes": 0
+        },
+        {
+          "number": 43,
+          "name": "qupfw_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "0F271F28-1C3E-B64B-452F-CD7DE8209EB3",
+          "startSector": 479062,
+          "sectorCount": 20,
+          "attributes": 0
+        },
+        {
+          "number": 44,
+          "name": "vbmeta_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "A2099D47-84A5-207B-D7CC-1155C7040647",
+          "startSector": 479082,
+          "sectorCount": 16,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 45,
+          "name": "dtbo_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "3281D60D-4298-1739-F204-2D5383EE16A7",
+          "startSector": 479098,
+          "sectorCount": 6144,
+          "attributes": 0
+        },
+        {
+          "number": 46,
+          "name": "uefisecapp_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "837BFA89-201E-B842-5EAF-DBE99869B5BE",
+          "startSector": 485242,
+          "sectorCount": 512,
+          "attributes": 0
+        },
+        {
+          "number": 47,
+          "name": "imagefv_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "FD747F4D-9D86-BFD7-4C93-A1171C80763D",
+          "startSector": 485754,
+          "sectorCount": 512,
+          "attributes": 1
+        },
+        {
+          "number": 48,
+          "name": "shrm_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "A9174D1B-6131-6620-C51F-8E3FD0FA8F5E",
+          "startSector": 486266,
+          "sectorCount": 64,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 49,
+          "name": "vm-bootsys_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "CE8B2AE6-242C-B300-51EB-E515D2A8BBD7",
+          "startSector": 486330,
+          "sectorCount": 137500,
+          "attributes": 0
+        },
+        {
+          "number": 50,
+          "name": "cpucp_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "AEBA63B3-A18C-9E57-5176-EA0280869FF3",
+          "startSector": 623830,
+          "sectorCount": 256,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 51,
+          "name": "featenabler_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "BCD8A61C-EB61-BBC8-3C68-E162952E54AE",
+          "startSector": 624086,
+          "sectorCount": 32,
+          "attributes": 0
+        },
+        {
+          "number": 52,
+          "name": "vendor_boot_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "1ECBA129-BB20-C965-1BF8-71ED8F91A56E",
+          "startSector": 624118,
+          "sectorCount": 24576,
+          "attributes": 0
+        },
+        {
+          "number": 53,
+          "name": "qweslicstore_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "526A8911-3A72-DF2D-4055-D0CF5A73B4D3",
+          "startSector": 648694,
+          "sectorCount": 64,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 54,
+          "name": "recovery_b",
+          "typeGuid": "77036CD4-03D5-42BB-8ED1-37E5A88BAA34",
+          "partUuid": "093CFED3-4A96-E0DC-8805-F3FC39930BC9",
+          "startSector": 648758,
+          "sectorCount": 25600,
+          "attributes": 0
+        },
+        {
+          "number": 55,
+          "name": "xbl_ramdump_b",
+          "typeGuid": "C3E58B09-ABCB-42EA-9F0C-3FA453FA892E",
+          "partUuid": "461A6E7C-9337-0D0C-4F42-B4626D368CD0",
+          "startSector": 674358,
+          "sectorCount": 512,
+          "attributes": 0
+        },
+        {
+          "number": 56,
+          "name": "init_boot_b",
+          "typeGuid": "E5B0F3F7-6606-43DA-BCE1-84DC0A239DDD",
+          "partUuid": "0018A2F8-9932-AE04-AB98-066D49FFB6BF",
+          "startSector": 674870,
+          "sectorCount": 2048,
+          "attributes": 0
+        },
+        {
+          "number": 57,
+          "name": "cpucp_dtb_b",
+          "typeGuid": "57213A2B-39DE-4184-97DE-645D37913E4E",
+          "partUuid": "7185C4F8-481B-2371-08CC-DC78BC0B1DDB",
+          "startSector": 676918,
+          "sectorCount": 16,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 58,
+          "name": "pvmfw_b",
+          "typeGuid": "6E5554C2-EAF7-4E75-BF14-BA2E3CC13D3C",
+          "partUuid": "9B91A605-3386-5248-D97B-6EF18175DC06",
+          "startSector": 676934,
+          "sectorCount": 256,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 59,
+          "name": "spuservice_b",
+          "typeGuid": "7184C01F-26D7-409F-8A49-EAE8EC949A7C",
+          "partUuid": "D1FA657E-3471-C3F2-04E3-85BAF176BCB3",
+          "startSector": 677190,
+          "sectorCount": 32,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 60,
+          "name": "devinfo",
+          "typeGuid": "65ADDCF4-0C5C-4D9A-AC2D-D90B5CBFCD03",
+          "partUuid": "55BC7EF6-41E6-A6E9-2E70-836DE85BAA77",
+          "startSector": 677222,
+          "sectorCount": 1,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 61,
+          "name": "toolsfv",
+          "typeGuid": "97745ABA-135A-44C3-9ADC-05616173C24C",
+          "partUuid": "96023997-AECB-18AE-5C56-09746F3B6C96",
+          "startSector": 677223,
+          "sectorCount": 256,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 62,
+          "name": "logfs",
+          "typeGuid": "BC0330EB-3410-4951-A617-03898DBE3372",
+          "partUuid": "205A6D68-BD8E-0FFA-F2FC-3A5BC5A79294",
+          "startSector": 677479,
+          "sectorCount": 2048,
+          "attributes": 0
+        },
+        {
+          "number": 63,
+          "name": "storsec",
+          "typeGuid": "02DB45FE-AD1B-4CB6-AECC-0042C637DEFA",
+          "partUuid": "51779B5A-349E-0D75-131A-6ADAAF9B85B2",
+          "startSector": 679527,
+          "sectorCount": 32,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 64,
+          "name": "uefivarstore",
+          "typeGuid": "165BD6BC-9250-4AC8-95A7-A93F4A440066",
+          "partUuid": "A440BCF5-762E-45E8-0DD4-4AEDE81CE8D0",
+          "startSector": 679559,
+          "sectorCount": 128,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 65,
+          "name": "secdata",
+          "typeGuid": "76CFC7EF-039D-4E2C-B81E-4DD8C2CB2A93",
+          "partUuid": "1DB2A40C-561A-4BC8-FEE2-FB78C3A810EF",
+          "startSector": 679687,
+          "sectorCount": 7,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 66,
+          "name": "vm-persist",
+          "typeGuid": "15F54A44-CB65-4CC5-92DE-38B13485BFDF",
+          "partUuid": "4EAA9219-FAC7-1C76-636A-F531DA0AE033",
+          "startSector": 679694,
+          "sectorCount": 30720,
+          "attributes": 0
+        },
+        {
+          "number": 67,
+          "name": "mdcompress",
+          "typeGuid": "C6A5A9F5-86CD-4BEA-A2CA-6C58644B0DA8",
+          "partUuid": "BD2F5C16-CC2C-58FC-B5A3-A3290EACBEE9",
+          "startSector": 710414,
+          "sectorCount": 5120,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 68,
+          "name": "connsec",
+          "typeGuid": "6A716F7C-B68A-4977-9AFE-452BE73594A6",
+          "partUuid": "2DAD9B47-D63E-096A-D9E5-EC62E56AE844",
+          "startSector": 715534,
+          "sectorCount": 32,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 69,
+          "name": "tzsc",
+          "typeGuid": "478DEA49-ABE9-4391-85DF-BF4BC2EB08F6",
+          "partUuid": "2D7138C0-FFD4-F05F-8E9E-6AFE015996D8",
+          "startSector": 715566,
+          "sectorCount": 32,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 70,
+          "name": "spunvm",
+          "typeGuid": "E42E2B4C-33B0-429B-B1EF-D341C547022C",
+          "partUuid": "F75C8016-93D4-DE9D-C7B8-9441026392E3",
+          "startSector": 715598,
+          "sectorCount": 8192,
+          "attributes": 0
+        },
+        {
+          "number": 71,
+          "name": "xbl_sc_test_mode",
+          "typeGuid": "91FDD2B9-8ED3-4176-BC42-260F2E34D04A",
+          "partUuid": "AE009E66-B201-8AF6-56BA-3D7D75EA3D32",
+          "startSector": 723790,
+          "sectorCount": 16,
+          "attributes": 0
+        },
+        {
+          "number": 72,
+          "name": "xbl_sc_logs",
+          "typeGuid": "F7EECB66-781A-439A-8955-70E12ED4A7A0",
+          "partUuid": "0AD0751F-CADA-5C1F-2D3F-2C34588195F7",
+          "startSector": 723806,
+          "sectorCount": 32,
+          "attributes": 0
+        },
+        {
+          "number": 73,
+          "name": "dpm",
+          "typeGuid": "A7A4F43A-888F-4913-8C2B-E1BC64BCE08F",
+          "partUuid": "34A6BDA5-8AA0-350F-8D28-9B2DB9A934FF",
+          "startSector": 723838,
+          "sectorCount": 2,
+          "attributes": 1152921504606846976
+        }
+      ]
+    },
+    {
+      "lun": 5,
+      "sectorSize": 4096,
+      "totalSectors": 8192,
+      "diskGuid": "8E76654D-9E19-91E5-D6F4-A093BDA894A4",
+      "sourceFingerprint": "1DEA7B96CC9CF6FBDC893695A2DFC3F2CF703EBF7E66431DDB426725E94D06F3",
+      "partitions": [
+        {
+          "number": 1,
+          "name": "ALIGN_TO_128K_2",
+          "typeGuid": "6891A3B7-0CCC-4705-BB53-2673CAC193BD",
+          "partUuid": "AF2447F6-9D6C-D399-A21D-DEEFA9BA4FC2",
+          "startSector": 6,
+          "sectorCount": 26,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 2,
+          "name": "modemst1",
+          "typeGuid": "EBBEADAF-22C9-E33B-8F5D-0E81686A68CB",
+          "partUuid": "29445A7B-5D69-0E8E-1DD1-553FC6CC059A",
+          "startSector": 32,
+          "sectorCount": 1024,
+          "attributes": 0
+        },
+        {
+          "number": 3,
+          "name": "modemst2",
+          "typeGuid": "0A288B1F-22C9-E33B-8F5D-0E81686A68CB",
+          "partUuid": "E6432C48-78A2-43B4-B236-6A8FCBDC6342",
+          "startSector": 1056,
+          "sectorCount": 1024,
+          "attributes": 0
+        },
+        {
+          "number": 4,
+          "name": "fsg",
+          "typeGuid": "638FF8E2-22C9-E33B-8F5D-0E81686A68CB",
+          "partUuid": "0299E9B2-8D37-F07C-9544-328953E75929",
+          "startSector": 2080,
+          "sectorCount": 1024,
+          "attributes": 1152921504606846976
+        },
+        {
+          "number": 5,
+          "name": "fsc",
+          "typeGuid": "57B90A16-22C9-E33B-8F5D-0E81686A68CB",
+          "partUuid": "731B3824-4AFA-871B-A702-F0A8334F6063",
+          "startSector": 3104,
+          "sectorCount": 32,
+          "attributes": 0
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "role": "gpt_lun0_primary",
+      "lun": 0,
+      "startSector": 0,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun0_primary.bin",
+      "length": 262144,
+      "sha256": "BEF33E91BDD5FF5B44EDEF760164DB3FC6CBE82574534027115E9572E49D57CD"
+    },
+    {
+      "role": "gpt_lun0_backup",
+      "lun": 0,
+      "startSector": 61390784,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun0_backup.bin",
+      "length": 262144,
+      "sha256": "FBB75A9CA8D92C778B7D7D4EE8EB196ED3DE26355E5E98715A737C7B2849E007"
+    },
+    {
+      "role": "gpt_lun1_primary",
+      "lun": 1,
+      "startSector": 0,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun1_primary.bin",
+      "length": 262144,
+      "sha256": "D7989D2F7D2355AA2234BA24767BC11D7C17838AC84A4A743F2E4D5EFBD7F840"
+    },
+    {
+      "role": "gpt_lun1_backup",
+      "lun": 1,
+      "startSector": 5056,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun1_backup.bin",
+      "length": 262144,
+      "sha256": "734EC45C66372CBF1A57F2E6325AACE9E3D7A12238387091CB88AF6E52B52469"
+    },
+    {
+      "role": "gpt_lun2_primary",
+      "lun": 2,
+      "startSector": 0,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun2_primary.bin",
+      "length": 262144,
+      "sha256": "008BCAAD4BC350B9929373F5EAD7445846B22B63482199F55A1BE9492E4F7450"
+    },
+    {
+      "role": "gpt_lun2_backup",
+      "lun": 2,
+      "startSector": 5056,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun2_backup.bin",
+      "length": 262144,
+      "sha256": "008CDACDAAEDB05B8CB6B8F83994D137256C34505C88594E1C3E052EC419BF5E"
+    },
+    {
+      "role": "gpt_lun3_primary",
+      "lun": 3,
+      "startSector": 0,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun3_primary.bin",
+      "length": 262144,
+      "sha256": "BBC5B6CA2FE9BE3C3DC73A04335953646FCB9152F7DBD48AD2267CBD5B39E748"
+    },
+    {
+      "role": "gpt_lun3_backup",
+      "lun": 3,
+      "startSector": 8128,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun3_backup.bin",
+      "length": 262144,
+      "sha256": "85C1E94F4D3AA85CFB27374A9A88F522177175FE2B1215410AD773A758F8ADE1"
+    },
+    {
+      "role": "gpt_lun4_primary",
+      "lun": 4,
+      "startSector": 0,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun4_primary.bin",
+      "length": 262144,
+      "sha256": "94FB6255BCBA1E1A7851B393A279E9FEEAD75BB1B4ABC264CD22FF5D4CCC2C40"
+    },
+    {
+      "role": "gpt_lun4_backup",
+      "lun": 4,
+      "startSector": 1048512,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun4_backup.bin",
+      "length": 262144,
+      "sha256": "79FA0CA8BF72F3CAFC9026057775B2D14AF2FC4C7EA6CDE5D54A9701D81FA20E"
+    },
+    {
+      "role": "gpt_lun5_primary",
+      "lun": 5,
+      "startSector": 0,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun5_primary.bin",
+      "length": 262144,
+      "sha256": "39CE3D4AE8B4985ED8ACECC603F2E93DF411FA4CA484A9725ADE99AB3AD38D00"
+    },
+    {
+      "role": "gpt_lun5_backup",
+      "lun": 5,
+      "startSector": 8128,
+      "sectorCount": 64,
+      "sectorSize": 4096,
+      "partUuid": null,
+      "relativePath": "gpt_lun5_backup.bin",
+      "length": 262144,
+      "sha256": "6E40742FAAC9B7A4A673C131E9F37ECFB8F230450C7E97A079B3FB2A2DE70378"
+    },
+    {
+      "role": "proinfo",
+      "lun": 0,
+      "startSector": 6,
+      "sectorCount": 768,
+      "sectorSize": 4096,
+      "partUuid": "20A24D0E-8155-575E-E734-AEED220D042C",
+      "relativePath": "proinfo.bin",
+      "length": 3145728,
+      "sha256": "BBD05CF6097AC9B1F89EA29D2542C1B7B67EE46848393895F5A9E43FA1F621E5"
+    },
+    {
+      "role": "lenovolock",
+      "lun": 0,
+      "startSector": 774,
+      "sectorCount": 128,
+      "sectorSize": 4096,
+      "partUuid": "49C374D3-D413-04FD-15E4-34B7146A99B6",
+      "relativePath": "lenovolock.bin",
+      "length": 524288,
+      "sha256": "07854D2FEF297A06BA81685E660C332DE36D5D18D546927D30DAAD6D7FDA1541"
+    },
+    {
+      "role": "ssd",
+      "lun": 0,
+      "startSector": 902,
+      "sectorCount": 2,
+      "sectorSize": 4096,
+      "partUuid": "BBB1F53F-A8B7-31A6-378D-A74993E78D11",
+      "relativePath": "ssd.bin",
+      "length": 8192,
+      "sha256": "9F1DCBC35C350D6027F98BE0F5C8B43B42CA52B7604459C0C42BE3AA88913D47"
+    },
+    {
+      "role": "persist",
+      "lun": 0,
+      "startSector": 904,
+      "sectorCount": 8192,
+      "sectorSize": 4096,
+      "partUuid": "E8BF2B68-2039-F332-C1EC-E5270B7E4708",
+      "relativePath": "persist.bin",
+      "length": 33554432,
+      "sha256": "AAEDD5331830BC88C61327D619FC255C5690B3CCE067FAFA6D683B5D18F2B282"
+    },
+    {
+      "role": "misc",
+      "lun": 0,
+      "startSector": 9096,
+      "sectorCount": 256,
+      "sectorSize": 4096,
+      "partUuid": "B8D085CD-EBDD-064E-A0E6-B37CEEAC2812",
+      "relativePath": "misc.bin",
+      "length": 1048576,
+      "sha256": "85094313EBD62C04D8CE35EB11EA19D48B616D54B762B98B3B6FB0A832037187"
+    },
+    {
+      "role": "keystore",
+      "lun": 0,
+      "startSector": 9352,
+      "sectorCount": 128,
+      "sectorSize": 4096,
+      "partUuid": "51585223-DB97-691D-3381-1B8AB673CD10",
+      "relativePath": "keystore.bin",
+      "length": 524288,
+      "sha256": "07854D2FEF297A06BA81685E660C332DE36D5D18D546927D30DAAD6D7FDA1541"
+    },
+    {
+      "role": "frp",
+      "lun": 0,
+      "startSector": 9480,
+      "sectorCount": 128,
+      "sectorSize": 4096,
+      "partUuid": "B11BF2B3-3627-BE42-3F22-93CCA9817E1B",
+      "relativePath": "frp.bin",
+      "length": 524288,
+      "sha256": "640643EC0516DC76D22B5AFAB41C686E08D7E3E06B1DB03215C5B345EFC1B86E"
+    },
+    {
+      "role": "vbmeta_system_a",
+      "lun": 0,
+      "startSector": 4990344,
+      "sectorCount": 16,
+      "sectorSize": 4096,
+      "partUuid": "3FE74CC9-5BFC-A2A6-43F2-858269DE3AE4",
+      "relativePath": "vbmeta_system_a.bin",
+      "length": 65536,
+      "sha256": "24D7A14E85BBC4726CA7A2C0A2EFB88F94A219E217C38D1C80265BACBFFB031C"
+    },
+    {
+      "role": "vbmeta_system_b",
+      "lun": 0,
+      "startSector": 4990360,
+      "sectorCount": 16,
+      "sectorSize": 4096,
+      "partUuid": "C5037247-A839-F41E-54D4-1E2A4D558612",
+      "relativePath": "vbmeta_system_b.bin",
+      "length": 65536,
+      "sha256": "6E3A6439A43A22CA251123373EFBE4B530C9D7DA86052AD3AB41402E80C677E7"
+    },
+    {
+      "role": "xbl_a",
+      "lun": 1,
+      "startSector": 6,
+      "sectorCount": 896,
+      "sectorSize": 4096,
+      "partUuid": "C48EDE4C-B4E7-222F-ED84-A9DD9F6ACD1F",
+      "relativePath": "xbl_a.bin",
+      "length": 3670016,
+      "sha256": "6CF9F9186E8D4516B8C99AB34CF670F8E9F7A213A29258C6234087EB98087C24"
+    },
+    {
+      "role": "xbl_config_a",
+      "lun": 1,
+      "startSector": 902,
+      "sectorCount": 60,
+      "sectorSize": 4096,
+      "partUuid": "ADAEEE94-264A-CBB6-7E18-15CEC73AB3A4",
+      "relativePath": "xbl_config_a.bin",
+      "length": 245760,
+      "sha256": "EE165BEFC3FCAC316F9C2EA0CD609207774AE5351AF554A8706DA29A7C90C0A4"
+    },
+    {
+      "role": "xbl_b",
+      "lun": 2,
+      "startSector": 6,
+      "sectorCount": 896,
+      "sectorSize": 4096,
+      "partUuid": "87928642-A24B-8734-EBA7-66ABE4C3A9F7",
+      "relativePath": "xbl_b.bin",
+      "length": 3670016,
+      "sha256": "3C45F6DA750CD6BDA95D88ABC38112CB4F35416A12B505D94201A7DE438A95C5"
+    },
+    {
+      "role": "xbl_config_b",
+      "lun": 2,
+      "startSector": 902,
+      "sectorCount": 60,
+      "sectorSize": 4096,
+      "partUuid": "97DBA04B-762A-DCF5-91D8-DD3E3BCE8F87",
+      "relativePath": "xbl_config_b.bin",
+      "length": 245760,
+      "sha256": "784A42941654E22CC416005F7805A0806F7414A481FF604FFE584095A44D0102"
+    },
+    {
+      "role": "cdt",
+      "lun": 3,
+      "startSector": 32,
+      "sectorCount": 32,
+      "sectorSize": 4096,
+      "partUuid": "1F5D6177-2FD2-9699-3D51-13DD2E97CFD4",
+      "relativePath": "cdt.bin",
+      "length": 131072,
+      "sha256": "FA43239BCEE7B97CA62F007CC68487560A39E19F74F3DDE7486DB3F98DF8E471"
+    },
+    {
+      "role": "ddr",
+      "lun": 3,
+      "startSector": 64,
+      "sectorCount": 256,
+      "sectorSize": 4096,
+      "partUuid": "951C8F91-7CB5-6155-21E7-1C2D745522A7",
+      "relativePath": "ddr.bin",
+      "length": 1048576,
+      "sha256": "91DF9AF62B27096C5D7B7F43646D44622B3B1768F386D738F0EF1BB2CCC19014"
+    },
+    {
+      "role": "boot_a",
+      "lun": 4,
+      "startSector": 112006,
+      "sectorCount": 24576,
+      "sectorSize": 4096,
+      "partUuid": "1FDD4C19-F6FE-E145-86A9-A8DD225D6420",
+      "relativePath": "boot_a.bin",
+      "length": 100663296,
+      "sha256": "2F5BCC650A293D9E8893CC213E6FFCFB9F0EC30D7863284694464AB4DBA284DD"
+    },
+    {
+      "role": "boot_b",
+      "lun": 4,
+      "startSector": 454454,
+      "sectorCount": 24576,
+      "sectorSize": 4096,
+      "partUuid": "D50D363F-22FD-BF30-CFFB-5DA4FFE9032D",
+      "relativePath": "boot_b.bin",
+      "length": 100663296,
+      "sha256": "6C2B808731E1794818E7ECF4A57B7C649E9FDB169EEBA26EECF61BD6C5E16114"
+    },
+    {
+      "role": "init_boot_a",
+      "lun": 4,
+      "startSector": 340102,
+      "sectorCount": 2048,
+      "sectorSize": 4096,
+      "partUuid": "6D398425-6CD4-1BA1-8206-316BB5C50EC5",
+      "relativePath": "init_boot_a.bin",
+      "length": 8388608,
+      "sha256": "F1FB7E1CB9271727ED7376CFEB4C712FFBCECF217DD170485EBD26AAC908D6A3"
+    },
+    {
+      "role": "init_boot_b",
+      "lun": 4,
+      "startSector": 674870,
+      "sectorCount": 2048,
+      "sectorSize": 4096,
+      "partUuid": "0018A2F8-9932-AE04-AB98-066D49FFB6BF",
+      "relativePath": "init_boot_b.bin",
+      "length": 8388608,
+      "sha256": "6D0A20A69C3DA230BCE402E53CC94FFE63B55828F045F8E045901466BD1D4BD8"
+    },
+    {
+      "role": "vendor_boot_a",
+      "lun": 4,
+      "startSector": 281670,
+      "sectorCount": 24576,
+      "sectorSize": 4096,
+      "partUuid": "F5956EF8-E70A-5DFA-D274-66A93DC8962F",
+      "relativePath": "vendor_boot_a.bin",
+      "length": 100663296,
+      "sha256": "54CCF3CABC68B491B4116AD4AF67E2F78402C9D9BC68EE9623BFC5F8961BFB7B"
+    },
+    {
+      "role": "vendor_boot_b",
+      "lun": 4,
+      "startSector": 624118,
+      "sectorCount": 24576,
+      "sectorSize": 4096,
+      "partUuid": "1ECBA129-BB20-C965-1BF8-71ED8F91A56E",
+      "relativePath": "vendor_boot_b.bin",
+      "length": 100663296,
+      "sha256": "BCB84A383A7F175A027845B9A2D2ACF15897D80B7448C229EC19A684A122DB6C"
+    },
+    {
+      "role": "dtbo_a",
+      "lun": 4,
+      "startSector": 136650,
+      "sectorCount": 6144,
+      "sectorSize": 4096,
+      "partUuid": "9864DE79-180A-84B0-6470-BCC4B70E61FB",
+      "relativePath": "dtbo_a.bin",
+      "length": 25165824,
+      "sha256": "CA850BED84A812F5529367C74576AAB87FE668EE2D0C22D4757054E631FF0BB9"
+    },
+    {
+      "role": "dtbo_b",
+      "lun": 4,
+      "startSector": 479098,
+      "sectorCount": 6144,
+      "sectorSize": 4096,
+      "partUuid": "3281D60D-4298-1739-F204-2D5383EE16A7",
+      "relativePath": "dtbo_b.bin",
+      "length": 25165824,
+      "sha256": "C7EAE7DD5A678D2CAE51B42C02F7881C78984EE0C970EEEBDE710C3BA785F383"
+    },
+    {
+      "role": "vbmeta_a",
+      "lun": 4,
+      "startSector": 136634,
+      "sectorCount": 16,
+      "sectorSize": 4096,
+      "partUuid": "B460F345-9F90-D657-B62B-325322880519",
+      "relativePath": "vbmeta_a.bin",
+      "length": 65536,
+      "sha256": "F9380601CFABBFDB635D529103C927F6556A1CDBE47B5E0112B2BCE26B1A2311"
+    },
+    {
+      "role": "vbmeta_b",
+      "lun": 4,
+      "startSector": 479082,
+      "sectorCount": 16,
+      "sectorSize": 4096,
+      "partUuid": "A2099D47-84A5-207B-D7CC-1155C7040647",
+      "relativePath": "vbmeta_b.bin",
+      "length": 65536,
+      "sha256": "320FD5EAC6C9643B571B089A3DACB0B32D1FAA7446396AC3FEE2B4F56372AD96"
+    },
+    {
+      "role": "recovery_a",
+      "lun": 4,
+      "startSector": 313990,
+      "sectorCount": 25600,
+      "sectorSize": 4096,
+      "partUuid": "5CA0DDDB-DC0D-80E7-B201-FA0C426D5D05",
+      "relativePath": "recovery_a.bin",
+      "length": 104857600,
+      "sha256": "55D81711211B3483B8A14E1357ADCF937C6FAB80A6D0C13CE94901EAF3CC2D26"
+    },
+    {
+      "role": "recovery_b",
+      "lun": 4,
+      "startSector": 648758,
+      "sectorCount": 25600,
+      "sectorSize": 4096,
+      "partUuid": "093CFED3-4A96-E0DC-8805-F3FC39930BC9",
+      "relativePath": "recovery_b.bin",
+      "length": 104857600,
+      "sha256": "E4F764B9D839F61D875C60191393C417BB1A1CF9266A46F9D565DA758D2ACAA3"
+    },
+    {
+      "role": "devinfo",
+      "lun": 4,
+      "startSector": 677222,
+      "sectorCount": 1,
+      "sectorSize": 4096,
+      "partUuid": "55BC7EF6-41E6-A6E9-2E70-836DE85BAA77",
+      "relativePath": "devinfo.bin",
+      "length": 4096,
+      "sha256": "8AECC87A18DC44AFC291A0E592746FD4A67C880EF7F3634EEBC3AED14A66A857"
+    },
+    {
+      "role": "uefivarstore",
+      "lun": 4,
+      "startSector": 679559,
+      "sectorCount": 128,
+      "sectorSize": 4096,
+      "partUuid": "A440BCF5-762E-45E8-0DD4-4AEDE81CE8D0",
+      "relativePath": "uefivarstore.bin",
+      "length": 524288,
+      "sha256": "CE45965C09339A66306B00930E4449D7D906DFE2D70B7907470E3BCA0A1630B2"
+    },
+    {
+      "role": "secdata",
+      "lun": 4,
+      "startSector": 679687,
+      "sectorCount": 7,
+      "sectorSize": 4096,
+      "partUuid": "1DB2A40C-561A-4BC8-FEE2-FB78C3A810EF",
+      "relativePath": "secdata.bin",
+      "length": 28672,
+      "sha256": "373CF19759ABE160B774A1D733F23C47CC595B0E127615C6EBEF2D5D8D55644D"
+    },
+    {
+      "role": "connsec",
+      "lun": 4,
+      "startSector": 715534,
+      "sectorCount": 32,
+      "sectorSize": 4096,
+      "partUuid": "2DAD9B47-D63E-096A-D9E5-EC62E56AE844",
+      "relativePath": "connsec.bin",
+      "length": 131072,
+      "sha256": "FA43239BCEE7B97CA62F007CC68487560A39E19F74F3DDE7486DB3F98DF8E471"
+    },
+    {
+      "role": "spunvm",
+      "lun": 4,
+      "startSector": 715598,
+      "sectorCount": 8192,
+      "sectorSize": 4096,
+      "partUuid": "F75C8016-93D4-DE9D-C7B8-9441026392E3",
+      "relativePath": "spunvm.bin",
+      "length": 33554432,
+      "sha256": "45E3173CBE568A8F8DAE3F2568FCE17DE2069EE6BD0D9AA3F29A3E59FE3E13F3"
+    },
+    {
+      "role": "abl_a",
+      "lun": 4,
+      "startSector": 95238,
+      "sectorCount": 256,
+      "sectorSize": 4096,
+      "partUuid": "053EFDD5-5BC7-3FD7-917F-14CC7FA9FBA8",
+      "relativePath": "abl_a.bin",
+      "length": 1048576,
+      "sha256": "1CDC214A8F5CBD24878CCBA205CF71C61BE998696181D0933E3500113F326D72"
+    },
+    {
+      "role": "abl_b",
+      "lun": 4,
+      "startSector": 437686,
+      "sectorCount": 256,
+      "sectorSize": 4096,
+      "partUuid": "B32A4FF2-3955-0D07-A2F0-31927F97AF16",
+      "relativePath": "abl_b.bin",
+      "length": 1048576,
+      "sha256": "0893A197EBDBD712FDE3D375EB8FD3FAD8D86610AD2F23D2EB6CCB2D076D7C7B"
+    },
+    {
+      "role": "tz_a",
+      "lun": 4,
+      "startSector": 1542,
+      "sectorCount": 1024,
+      "sectorSize": 4096,
+      "partUuid": "9F5305FE-5863-5E00-CA6F-A5EE4732F35E",
+      "relativePath": "tz_a.bin",
+      "length": 4194304,
+      "sha256": "391778A0793159367C1D2189879A7DE8BC038A4123C4EC936DF62FB9C3728AC5"
+    },
+    {
+      "role": "tz_b",
+      "lun": 4,
+      "startSector": 343990,
+      "sectorCount": 1024,
+      "sectorSize": 4096,
+      "partUuid": "285855EA-4F68-68CD-1363-DB98C13E15FC",
+      "relativePath": "tz_b.bin",
+      "length": 4194304,
+      "sha256": "0E2D90D8437F36BCC1DF65F484263102D42A78024B78E3A25FC947CFC02F14AE"
+    },
+    {
+      "role": "hyp_a",
+      "lun": 4,
+      "startSector": 2566,
+      "sectorCount": 2048,
+      "sectorSize": 4096,
+      "partUuid": "246ABD24-507D-F188-BBB4-1D55B05995D6",
+      "relativePath": "hyp_a.bin",
+      "length": 8388608,
+      "sha256": "2DFD2756AD658BBD71A95D728E5B5C034D9BFE8B3B88365726F866C63A0F0B8A"
+    },
+    {
+      "role": "hyp_b",
+      "lun": 4,
+      "startSector": 345014,
+      "sectorCount": 2048,
+      "sectorSize": 4096,
+      "partUuid": "C88144B4-3C9F-2851-9C90-A033E1AF15DA",
+      "relativePath": "hyp_b.bin",
+      "length": 8388608,
+      "sha256": "3434AD18407B0721C842A5B721D93A9D71DACABBF178B4CA62AFC63DB86EBCBF"
+    },
+    {
+      "role": "keymaster_a",
+      "lun": 4,
+      "startSector": 111878,
+      "sectorCount": 128,
+      "sectorSize": 4096,
+      "partUuid": "9456F695-FBE7-51C8-6F23-614B0F2E6D23",
+      "relativePath": "keymaster_a.bin",
+      "length": 524288,
+      "sha256": "369A8B159947EBE8E64881088704EE186ACE4F4FE05F02B166B42405D7783B06"
+    },
+    {
+      "role": "keymaster_b",
+      "lun": 4,
+      "startSector": 454326,
+      "sectorCount": 128,
+      "sectorSize": 4096,
+      "partUuid": "71E8BEED-A318-6DB1-C87F-D25012130FBD",
+      "relativePath": "keymaster_b.bin",
+      "length": 524288,
+      "sha256": "923D3A348813652CD9897FDEF81C1E0F515B5CEB07F7F0CD7563A3C388890D46"
+    },
+    {
+      "role": "uefisecapp_a",
+      "lun": 4,
+      "startSector": 142794,
+      "sectorCount": 512,
+      "sectorSize": 4096,
+      "partUuid": "7BEBFF67-3863-61BE-0635-4A5994E580E6",
+      "relativePath": "uefisecapp_a.bin",
+      "length": 2097152,
+      "sha256": "A50AEBEEF208AC229622ACE78F47103F7CAFCAA5CCFD7521F806463E70CE3CEC"
+    },
+    {
+      "role": "uefisecapp_b",
+      "lun": 4,
+      "startSector": 485242,
+      "sectorCount": 512,
+      "sectorSize": 4096,
+      "partUuid": "837BFA89-201E-B842-5EAF-DBE99869B5BE",
+      "relativePath": "uefisecapp_b.bin",
+      "length": 2097152,
+      "sha256": "64B667706FF959B3A3CA9F1D6C69229E1020BD676483D34F302A91F83712BCBD"
+    },
+    {
+      "role": "spuservice_a",
+      "lun": 4,
+      "startSector": 342422,
+      "sectorCount": 32,
+      "sectorSize": 4096,
+      "partUuid": "337C1980-3D9E-1C47-219D-5C043FFDDB40",
+      "relativePath": "spuservice_a.bin",
+      "length": 131072,
+      "sha256": "C27CFCAAC74DCDE7F5CD36FBF9C370BAE60384558660B3F532EFFCC6D0766134"
+    },
+    {
+      "role": "spuservice_b",
+      "lun": 4,
+      "startSector": 677190,
+      "sectorCount": 32,
+      "sectorSize": 4096,
+      "partUuid": "D1FA657E-3471-C3F2-04E3-85BAF176BCB3",
+      "relativePath": "spuservice_b.bin",
+      "length": 131072,
+      "sha256": "0F6B61F520284CB0186BD43F83BD0D602BF0BA374B7316793A4E3DD5066DE3CD"
+    },
+    {
+      "role": "tzsc",
+      "lun": 4,
+      "startSector": 715566,
+      "sectorCount": 32,
+      "sectorSize": 4096,
+      "partUuid": "2D7138C0-FFD4-F05F-8E9E-6AFE015996D8",
+      "relativePath": "tzsc.bin",
+      "length": 131072,
+      "sha256": "FA43239BCEE7B97CA62F007CC68487560A39E19F74F3DDE7486DB3F98DF8E471"
+    },
+    {
+      "role": "storsec",
+      "lun": 4,
+      "startSector": 679527,
+      "sectorCount": 32,
+      "sectorSize": 4096,
+      "partUuid": "51779B5A-349E-0D75-131A-6ADAAF9B85B2",
+      "relativePath": "storsec.bin",
+      "length": 131072,
+      "sha256": "A78015FC24E0DF4E8DDF9D992D965756D82B57797937EE60D516E856D55F28AE"
+    },
+    {
+      "role": "modemst1",
+      "lun": 5,
+      "startSector": 32,
+      "sectorCount": 1024,
+      "sectorSize": 4096,
+      "partUuid": "29445A7B-5D69-0E8E-1DD1-553FC6CC059A",
+      "relativePath": "modemst1.bin",
+      "length": 4194304,
+      "sha256": "BB9F8DF61474D25E71FA00722318CD387396CA1736605E1248821CC0DE3D3AF8"
+    },
+    {
+      "role": "modemst2",
+      "lun": 5,
+      "startSector": 1056,
+      "sectorCount": 1024,
+      "sectorSize": 4096,
+      "partUuid": "E6432C48-78A2-43B4-B236-6A8FCBDC6342",
+      "relativePath": "modemst2.bin",
+      "length": 4194304,
+      "sha256": "BB9F8DF61474D25E71FA00722318CD387396CA1736605E1248821CC0DE3D3AF8"
+    },
+    {
+      "role": "fsg",
+      "lun": 5,
+      "startSector": 2080,
+      "sectorCount": 1024,
+      "sectorSize": 4096,
+      "partUuid": "0299E9B2-8D37-F07C-9544-328953E75929",
+      "relativePath": "fsg.bin",
+      "length": 4194304,
+      "sha256": "BB9F8DF61474D25E71FA00722318CD387396CA1736605E1248821CC0DE3D3AF8"
+    },
+    {
+      "role": "fsc",
+      "lun": 5,
+      "startSector": 3104,
+      "sectorCount": 32,
+      "sectorSize": 4096,
+      "partUuid": "731B3824-4AFA-871B-A702-F0A8334F6063",
+      "relativePath": "fsc.bin",
+      "length": 131072,
+      "sha256": "FA43239BCEE7B97CA62F007CC68487560A39E19F74F3DDE7486DB3F98DF8E471"
+    }
+  ]
+}

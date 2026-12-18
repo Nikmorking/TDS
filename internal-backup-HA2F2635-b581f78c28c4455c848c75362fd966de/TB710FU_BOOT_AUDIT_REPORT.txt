@@ -1,0 +1,98 @@
+TB710FU / SM8650 — BOOT PARTITION AUDIT
+Дата: 2026-12-18T15:21:10.108065+03:00
+Режим: только чтение; файлы не изменяются.
+
+Файл: boot_a.bin
+Размер: 100,663,296 bytes
+SHA256: 2f5bcc650a293d9e8893cc213e6ffcfb9f0ec30d7863284694464ab4dba284dd
+Magic: b'ANDROID!'
+Тип: Android boot image
+Header version: 4
+Page size: 4096
+Kernel size: 35633664
+Ramdisk size: 0
+Second size: 0
+DTB size: 0
+OS version field: 0
+Kernel offset: 4096
+Ramdisk offset: 35639296
+
+Файл: vendor_boot_a.bin
+Размер: 100,663,296 bytes
+SHA256: 54ccf3cabc68b491b4116ad4af67e2f78402c9d9bc68ee9623bfc5f8961bfb7b
+Magic: b'VNDRBOOT'
+Тип: Android vendor_boot image
+Header version: 4
+Page size: 4096
+Vendor ramdisk size: 8749067
+Header size: 2128
+DTB size: 3244321
+Ramdisk table size: 0
+Ramdisk table entries: 108
+Ramdisk table entry size: 1
+Bootconfig size: 108
+
+Файл: init_boot_a.bin
+Размер: 8,388,608 bytes
+SHA256: f1fb7e1cb9271727ed7376cfeb4c712ffbcecf217dd170485ebd26aac908d6a3
+Magic: b'ANDROID!'
+Тип: Android boot image
+Header version: 4
+Page size: 4096
+Kernel size: 0
+Ramdisk size: 2095995
+Second size: 0
+DTB size: 0
+OS version field: 0
+Kernel offset: 4096
+Ramdisk offset: 4096
+
+Файл: boot_b.bin
+Размер: 100,663,296 bytes
+SHA256: 6c2b808731e1794818e7ecf4a57b7c649e9fdb169eeba26eecf61bd6c5e16114
+Magic: b'ANDROID!'
+Тип: Android boot image
+Header version: 4
+Page size: 4096
+Kernel size: 35428864
+Ramdisk size: 0
+Second size: 0
+DTB size: 0
+OS version field: 0
+Kernel offset: 4096
+Ramdisk offset: 35434496
+
+Файл: vendor_boot_b.bin
+Размер: 100,663,296 bytes
+SHA256: bcb84a383a7f175a027845b9a2d2acf15897d80b7448c229ec19a684a122db6c
+Magic: b'VNDRBOOT'
+Тип: Android vendor_boot image
+Header version: 4
+Page size: 4096
+Vendor ramdisk size: 8680674
+Header size: 2128
+DTB size: 3243613
+Ramdisk table size: 0
+Ramdisk table entries: 108
+Ramdisk table entry size: 1
+Bootconfig size: 108
+
+Файл: init_boot_b.bin
+Размер: 8,388,608 bytes
+SHA256: 6d0a20a69c3da230bce402e53cc94ffe63b55828f045f8e045901466bd1d4bd8
+Magic: b'ANDROID!'
+Тип: Android boot image
+Header version: 4
+Page size: 4096
+Kernel size: 0
+Ramdisk size: 2095995
+Second size: 0
+DTB size: 0
+OS version field: 0
+Kernel offset: 4096
+Ramdisk offset: 4096
+
+СРАВНЕНИЕ A/B
+boot: DIFFERENT
+vendor_boot: DIFFERENT
+init_boot: DIFFERENT

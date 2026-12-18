@@ -1,0 +1,52 @@
+TB710FU VENDOR_BOOT AUDIT
+Дата: 2026-12-18T15:23:17.514394+03:00
+
+========== SLOT A ==========
+Файл: vendor_boot_a.bin
+Header version: 4
+Page size: 4096
+Header size: 2128
+Vendor ramdisk size: 8749067
+DTB size: 3244321
+DTB address: 0x1F00000
+Table size: 108
+Table entries: 1
+Table entry size: 108
+Bootconfig size: 153
+Table offset: 12005376
+  Запись #0
+  Ramdisk size: 8749067
+  Ramdisk offset: 0
+  Type: 1
+  Name: 
+  Board IDs: 
+Boot ramdisk: 0
+Init boot ramdisk: 2095995
+Total ramdisk: 10845062
+Aligned total: 10846208
+Расчётное окно по формуле проекта: 254959616 bytes
+
+========== SLOT B ==========
+Файл: vendor_boot_b.bin
+Header version: 4
+Page size: 4096
+Header size: 2128
+Vendor ramdisk size: 8680674
+DTB size: 3243613
+DTB address: 0x1F00000
+Table size: 108
+Table entries: 1
+Table entry size: 108
+Bootconfig size: 153
+Table offset: 11931648
+  Запись #0
+  Ramdisk size: 8680674
+  Ramdisk offset: 0
+  Type: 1
+  Name: 
+  Board IDs: 
+Boot ramdisk: 0
+Init boot ramdisk: 2095995
+Total ramdisk: 10776669
+Aligned total: 10780672
+Расчётное окно по формуле проекта: 255025152 bytes
